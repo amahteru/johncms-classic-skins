@@ -1,0 +1,441 @@
+/*design by kumkuduk*/
+/*http://kumkuduk.ru*/
+/*http://wsteep.ru*/
+a {text-decoration: none;}
+a:hover {text-decoration: underline;}
+body {
+    background: url(images/bg.png) repeat-x top fixed #6edffb;
+    color: #000000;
+    font-family: Comic Sans MS, Arial;
+    font-size: small;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 0;
+}
+.main {
+background: #ebffd7;
+}
+.main a {color: #3d3e3c; text-decoration: none;}
+form {
+    font-size: small;
+    margin: 0;
+    padding: 0;
+}
+
+h3 {
+    margin: 0;
+    padding: 0 0 2px 0;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid gray;
+    margin: 0;
+}
+
+p {
+    margin-bottom: 6px;
+    margin-top: 6px;
+}
+
+textarea {
+    width: 99%;
+    max-width: 640px;
+    border: 1px solid #ADB7BF;
+    padding: 5px;
+    margin-bottom: 3px;
+    border-radius: 2px;
+}
+
+ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+input, select {
+    border: 1px solid #ADB7BF;
+    padding: 3px;
+    border-radius: 2px;
+}
+
+input[type="submit"] {
+    background: #ffffff;
+	border: 1px dased #bdbdbd;
+    padding: 3px 5px;
+}
+
+img{
+    border: 0;
+}
+.logo {
+background:url(images/logbar.png);
+}
+.alarm {
+    background-color: #F23439;
+    border-bottom: 1px solid #CB1A1C;
+    color: #ffffff;
+    font-weight: bold;
+    padding: 4px;
+}
+
+.bblist {
+    color: #4A5663;
+    background: transparent url(../../images/dot.gif) no-repeat left;
+    padding: 0px 0px 0px 10px;
+}
+
+/*Панель bb*/
+.bbpopup {
+    margin-top: 3px;
+}
+
+/* Ссылки для панели bb*/
+.bbpopup a {
+    border: 1px solid #a7a7a7;
+    height: 10px;
+    display: inline-block;
+    margin: 1px;
+    vertical-align: middle;
+    width: 10px;
+}
+
+.bmenu {
+    background: url(images/bm.png) no-reoeat right bottom #eaf7fd;
+    border: 1px solid #bedbe8;
+    margin: 1px 0px;
+    padding: 2px 4px 4px 4px;
+	color: #7ab2cc;
+}
+
+.end {
+    text-align: center;
+}
+
+.fmenu {
+    background:url(images/header.png) repeat-x top #066495;
+	border-bottom: 4px solid #05496d;
+	border-right: 1px solid #05496d;
+	border-left: 1px solid #05496d;
+	color: #ffffff;
+	text-align: center;
+	padding: 9px;
+
+}
+.fmenu a:link {
+color: #ffffff;
+padding: 7px;
+}
+.fmenu a:visited {
+color: #ffffff;
+padding: 7px;
+}
+.fmenu w {
+color: #ffffff;
+}
+.footer {
+    background: #3A3A4E;
+    color: #fff;
+    margin: 0;
+    padding: 10px;
+}
+
+.func {
+    border-left: 4px solid #9acd32;
+    color: #757575;
+    font-size: x-small;
+    margin-left: 2px;
+    margin-top: 4px;
+    padding-left: 4px;
+}
+
+.gmenu {
+    background-color: #EDF7E8;
+    margin: 1px 0px;
+    border-bottom: 1px solid #DBEDD3;
+    padding: 3px 4px 3px 4px;
+}
+
+.gray {
+    color: #586776;
+}
+
+.greply {
+    border-left: 4px solid #009900;
+    color: #009900;
+    padding: 2px 0 2px 4px;
+}
+
+.hdr {
+    background-color: #f1f1f1;
+    border-bottom: 1px solid #595959;
+    font-weight: bold;
+    padding-left: 2px;
+}
+
+.logo {
+    background: url(images/logbar.png);
+}
+.header {
+    background: url(images/h2.gif) repeat-x top left #e5f5fb;
+    color: #08b6fe;
+    margin: 0;
+    padding: 7px;
+	text-align: center;
+}
+.header b {
+background: #ffffff;
+border: px solid #e4e5e6;
+border-radius: 0px 4px 4px 0px;
+color: #22b8f7;
+padding: 2px 3px 2px 4px;
+}
+.header { color: #22b8f7; text-decoration: none;}
+.left {
+    float: left;
+}
+
+.list1 {
+    background-color: #d9f4fd;
+    border: 1px solid #aae8fc;
+    text-shadow: 0px 1px #fff;
+    margin: 1px 0px;
+    padding: 5px;
+    color: #18b2f9;
+}
+
+.list2 {
+    text-shadow: 0px 1px #f0f0f0;
+    background-color: #f0fafc;
+    border: 1px solid #d2f6fb;
+    margin: 1px 0px;
+    padding: 5px;
+    color: #18b2f9;
+}
+
+.list1 a:link, .list1 a:visited, .list2 a:link, .list2 a:visited {
+    color: #18b2f9;
+    text-decoration: none;
+}
+
+.list1 a:hover, .list2 a:hover {
+    color: #18b2f9;
+    text-decoration: underline;
+}
+
+.spoilerhead {
+    background: #E8E8F2;
+    color: #211F67;
+    padding: 3px;
+    border: 1px solid #9898AD;
+}
+
+.spoilerbody {
+    background: #FAFAFC;
+    border: 1px solid #AFAFC4;
+    border-top: none;
+    padding: 4px;
+    color: #333;
+    border-radius: 0px 0px 3px 3px;
+}
+
+.maintxt {
+    background: #fff;
+    font-weight: normal;
+    margin: -6px 0px -6px 0px;
+    padding: 0px;
+    border-left: 1px solid #D3D8DE;
+    border-right: 1px solid #D3D8DE;
+}
+
+.maintxt p a:link, .maintxt p a:visited {
+    padding-left: 8px;
+}
+
+.menu {
+    color: #1b8dc8;
+    background: #ebf6fc;
+    padding: 8px;
+	border-bottom: 1px solid #cdebfb;
+}
+
+.menu a:link, .menu a:visited {
+    color: #1b8dc8;
+    text-decoration: none;
+}
+.menu a :hover {
+color: #1b8dc8
+text-decoration: none;
+}
+.news {
+    background-color: #fbfcfc;
+    border: 1px solid #b6e8fb;
+    color: #2E2E43;
+    font-size: x-small;
+    padding: 3px 4px 4px 4px;
+}
+
+.phdr {
+    background: url(images/phdr.png) repeat-x top left #17a3fc;
+    border-top: 1px solid #a4dbfb;
+    border-bottom: 1px solid #0666a2;
+    padding: 6px 8px;
+    color: #ffffff;
+}
+
+.phdr a:link, .phdr a:visited {
+    padding: 6px 8px;
+    color: #062757;
+	text-decoration: none;
+}
+
+.phpcode {
+    background-color: #E0E6E9;
+    border: 1px dotted #9FAEBB;
+    margin-top: 4px;
+    padding: 0 2px 0 2px;
+    /*overflow: auto;*/
+}
+
+.quote {
+    border-left: 4px solid #c0c0c0;
+    color: #878787;
+    font-size: x-small;
+    margin-left: 2px;
+    padding: 2px 0 2px 4px;
+}
+
+.reply {
+    border-left: 4px solid #EE0000;
+    color: #EE0000;
+    padding: 2px 0 2px 4px;
+}
+
+.rmenu {
+    background-color: #ff6262;
+    border-bottom: 1px solid #E3B9C9;
+    padding: 8px;
+    color: #172C34;
+}
+
+.sitemap {
+    background-color: #eeecd9;
+    margin: 0;
+    padding: 2px 4px 3px 4px;
+    font-size: xx-small;
+    height: 38px;
+    overflow: auto;
+}
+
+.status {
+    color: #CD853F;
+    font-size: x-small;
+    font-weight: bold;
+    padding-left: 0;
+}
+
+.sub {
+    border-top: 1px dotted #ccc;
+    font-size: x-small;
+    margin-top: 4px;
+}
+
+.tmn {
+    background: url(images/tmn.png) repeat-x top left #b4ebfd;
+    color: #02c0fe;
+    margin-bottom: 6px;
+	font-weight: bold;
+    padding: 5px;
+	text-align: center;
+}
+
+.topmenu {
+    background-color: #ebf6fc;
+    padding: 4px 8px;
+    font-size: 12px;
+    color: #616262;
+    border-bottom: 1px solid #ffffff;
+}
+.topmenu a {
+padding-bottom: 3px;
+}
+.topmenu input {
+    font-size: x-small
+}
+
+.user {
+    background-color: #fefefe;
+    margin: 1px 0px;
+    border-bottom: 1px solid #C6CED3;
+    padding: 3px 4px 3px 4px;
+}
+
+.user .gray {
+    color: #2E2E31;
+}
+
+.alarm a:link, .alarm a:visited {
+    color: #FFFFFF;
+    font-size: x-small;
+}
+
+.clip a:link, .clip a:visited {
+    color: #424e59;
+}
+
+.footer a:link, .footer a:visited {
+    color: #fff;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+.green, .green a:link, .green a:visited {
+    color: #008000;
+}
+
+.greply a:link, .greply a:visited {
+    color: #008800;
+}
+
+.red, .red a:link, .red a:visited {
+    color: #FF0000;
+}
+
+.reply a:link, .reply a:visited {
+    color: #DD0000;
+}
+
+.sub a:link, .sub a:visited {
+}
+
+.tmn a:link, .tmn a:visited, .bmenu a:link, .fmenu a:visited {
+    color: #02c0fe;
+    text-decoration: none;
+}
+
+.tmn a:hover, .gmenu a:hover, .bmenu a:hover, .menu a:hover, .tmn a:hover {
+    color: #0D1FE0;
+    text-decoration: none;
+}
+
+.currentpage {
+    background-color: #fff;
+    border: 1px solid #ADB7BF;
+    border-radius: 2px;
+    padding: 1px 6px;
+}
+
+a.pagenav {
+    border: 1px solid #C1CBD3;
+    padding: 0px 3px 0px 3px;
+    text-decoration: none;
+    border-radius: 2px;
+    padding: 0px 5px;
+}
+
+a.pagenav:hover {
+    background-color: #F5F7F7;
+    border: 1px solid #A0AAB4;
+}

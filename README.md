@@ -10,13 +10,13 @@
 
 | 目录 | 含义 | 数量 |
 |---|---|---|
-| [`usable/original/`](usable/original/) | 原版直接可用 | 8 |
+| [`usable/original/`](usable/original/) | 原版直接可用 | 10 |
 | [`usable/patched/`](usable/patched/) | 补全样式后可用 | 7 |
 | [`needs-logo/`](needs-logo/) | 缺原版 logo | 10 |
-| [`minor-issues/`](minor-issues/) | 有小问题 | 1 |
-| [`missing-styles/`](missing-styles/) | 缺样式 | 17 |
-| [`not-recommended/`](not-recommended/) | 不建议 | 11 |
-| [`duplicates/`](duplicates/) | 重复 | 8 |
+| [`minor-issues/`](minor-issues/) | 有小问题 | 4 |
+| [`missing-styles/`](missing-styles/) | 缺样式 | 30 |
+| [`not-recommended/`](not-recommended/) | 不建议 | 14 |
+| [`duplicates/`](duplicates/) | 重复 | 5 |
 
 ## 皮肤清单
 
@@ -32,6 +32,8 @@
 | [Vangel](usable/original/Vangel/) | Vangel (youfeat.ru) | — |
 | [default_mod_kip](usable/original/default_mod_kip/) | kip | — |
 | [prostreet_mod_kip](usable/original/prostreet_mod_kip/) | kip | — |
+| [catroxs-wap](usable/original/catroxs-wap/) | catroxs.org | 图片沿用 blackwap |
+| [blue_panel](usable/original/blue_panel/) | — | — |
 
 ### 补全样式后可用
 
@@ -65,6 +67,9 @@
 | 皮肤 | 作者 | 说明 |
 |---|---|---|
 | [Chocolate](minor-issues/Chocolate/) | Z3RO (shapy.us) | 只有 logo.png，没有 logo.gif |
+| [catroxs-web](minor-issues/catroxs-web/) | catroxs.org | catroxs-wap 的电脑版，缺 down.png |
+| [wblue](minor-issues/wblue/) | — | 6.x 皮肤，没带图标 |
+| [wgreen](minor-issues/wgreen/) | — | 6.x 皮肤，没带图标 |
 
 ### 缺样式
 
@@ -87,13 +92,24 @@
 | [dj-zver](missing-styles/dj-zver/) | — | 缺 .gray .left .green .phpcode .clip |
 | [orange](missing-styles/orange/) | — | 缺 .gray .left .green .phpcode .clip |
 | [summer](missing-styles/summer/) | — | 缺 .b .c .clip |
+| [newyear_dolmat](missing-styles/newyear_dolmat/) | Dolmat | 缺 .b .c .clip |
+| [web_notepad](missing-styles/web_notepad/) | Kip | 缺 .hdr |
+| [web_kip](missing-styles/web_kip/) | Kip | 缺 .hdr |
+| [web_kip_430](missing-styles/web_kip_430/) | Kip | 缺 .hdr |
+| [merah-putih-mafut](missing-styles/merah-putih-mafut/) | CmsFut (m.wapblog.us) | 缺 .left .b .c |
+| [new_year_kumkuduk](missing-styles/new_year_kumkuduk/) | kumkuduk | 缺 .b .c |
+| [carbon](missing-styles/carbon/) | K1p (Kip) | 缺 .left .b .c .clip .hdr |
+| [gtouch](missing-styles/gtouch/) | — | 缺 .b .c .tmn .header |
+| [pda_dolmat](missing-styles/pda_dolmat/) | Dolmat | 缺 .b .c |
+| [web_mod52](missing-styles/web_mod52/) | — | 缺 .b .c |
+| [selemet_web](missing-styles/selemet_web/) | selemet | 缺 .b .c .maintxt .header .hdr |
+| [default_web](missing-styles/default_web/) | — | 缺 .b .c |
+| [selemet_mod](missing-styles/selemet_mod/) | — | 缺 .b .c .maintxt .header .hdr |
 
 ### 不建议
 
 | 皮肤 | 作者 | 说明 |
 |---|---|---|
-| [Cam_xanh](not-recommended/Cam_xanh/) | Mackie | 不是 JohnCMS 皮肤（XtGem 用） |
-| [Den-Xi](not-recommended/Den-Xi/) | — | 不是 JohnCMS 皮肤 |
 | [G-arts](not-recommended/G-arts/) | — | 缺 9 个样式 |
 | [vio](not-recommended/vio/) | — | 缺 14 个样式 |
 | [red](not-recommended/red/) | — | 缺 17 个样式 |
@@ -103,6 +119,11 @@
 | [colortheme_lightblack](not-recommended/colortheme_lightblack/) | — | 缺 20 个样式 |
 | [colortheme_lightviolet](not-recommended/colortheme_lightviolet/) | — | 缺 20 个样式 |
 | [colortheme_lightred](not-recommended/colortheme_lightred/) | — | 缺 20 个样式 |
+| [varg_web](not-recommended/varg_web/) | VARG | 要配作者自己的 web 模块 PHP |
+| [varg_wap](not-recommended/varg_wap/) | VARG | 要配作者自己的 web 模块 PHP |
+| [diz_2009](not-recommended/diz_2009/) | — | 缺 8 个样式 |
+| [Lite](not-recommended/Lite/) | — | 7.x 的 Bootstrap 皮肤 |
+| [my_island](not-recommended/my_island/) | — | 7.x 的 Bootstrap 触屏皮肤 |
 
 ### 重复
 
@@ -113,12 +134,9 @@
 | [Xanh_mackie](duplicates/Xanh_mackie/) | Mad (wapdiz.ru) | john3.0 被改过（logo 被替换、加宽） |
 | [toi](duplicates/toi/) | Mad (wapdiz.ru) | blackwap 被改过 |
 | [Cuhyc_red-vn](duplicates/Cuhyc_red-vn/) | cuHyc | Cuhyc_red 被改过（logo、图标被替换，加宽） |
-| [default-vn](duplicates/default-vn/) | JohnCMS | 官方 default 的改动版 |
-| [oz-vn](duplicates/oz-vn/) | petrychuk.com | 官方 oz，署名被改为合集作者 |
-| [nvitulev_theme](duplicates/nvitulev_theme/) | petrychuk.com | 官方 oz（CSS 完全相同） |
 
 ## 来源与版权
 
-- 来源：JohnCMS 官方仓库、johncms.com 论坛附件（Wayback Machine 存档）、2010 年越南版整站包、2011 年越南皮肤合集（Top9xy，替换过其中多套的 logo）、NaikSoftware/EofCMS。
+- 来源：JohnCMS 官方仓库、johncms.com 论坛附件（Wayback Machine 存档）、2010 年越南版整站包、2011 年越南皮肤合集（Top9xy，替换过其中多套的 logo）、NaikSoftware/EofCMS、agusrisan/catroxs、flatcheap/JohnCMS、devcms.ru、wmzo.pro。
 - 只收录 CSS 和图片，原始包里的 PHP 一律未收录；EofCMS 的 blackwap、Chocolate 原目录夹带 PHP 后门，请勿从原始来源整包使用。
 - 版权归各自作者所有，署名原样保留，本仓库不授予任何许可；作者如不希望收录，请提 issue。

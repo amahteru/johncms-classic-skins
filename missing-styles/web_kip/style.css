@@ -1,0 +1,388 @@
+/*
+
+ОЛОЛО!!111адынадын
+Эта новэй дыз от Кипа О_о
+Он халавнэй!
+Кидацо какашкаме ф сторону аффтара низя!
+http://ezhyk.ru - зойди не сцы Гг
+
+*/
+
+
+a:link, a:visited{ color: #2F4902; text-decoration: none; }
+
+a:hover{ color: #DAE4C3; text-decoration: underline; background-color: #2F4902; margin: 1px; padding: 3px 4px 3px 4px; border-radius: 7px;}
+
+a:active{ color: #2F4902; text-decoration: none; }
+
+a:hover img{
+    border: 2px solid #FFFFFF;
+	-webkit-transform: rotate(-7deg);
+	-moz-transform: rotate(-7deg);
+	-o-transform: rotate(-7deg);
+}
+
+input, textarea, select {
+    color : #4F7B03;
+    background-color : #DAE4C3;
+    margin-right : 1px;
+    margin-bottom : 1px;
+    padding : 1px 4px;
+    border : 1px solid #2C312D;
+}
+
+input:hover, textarea:hover, select:hover {
+    color : #83A263;
+    background-color : #CEFF9D;
+    margin-right : 1px;
+    padding : 1px 4px;
+    border : 1px solid #2C312D;
+}
+
+input:focus, textarea:focus, select:focus {
+    color : #2C312D;
+    background-color : #FFFFFF;
+    margin-right : 1px;
+    padding : 1px 4px;
+    border : 1px solid #2C312D;
+}
+
+body{
+	background-color: #ffffff;
+	color: #000000;
+	font-family: Arial, Tahoma, sans-serif;
+	font-size: small;
+    width: 800px;
+	margin: auto;
+	padding: 0px;
+}
+
+form{ font-size: small; margin: 0px; padding: 0px; }
+
+h3{ margin: 0; padding: 0; padding-bottom: 2px; }
+
+hr{ border: 1px solid #2C312D; margin: 0; }
+
+p{ margin-top: 6px; margin-bottom: 6px; }
+
+ul{ margin: 0; padding-left: 20px; }
+
+.alarm{
+	background-color: #FF8080;
+	color: #601212;
+    text-align: center;
+	font-weight: bold;
+    border-radius: 10px;
+	padding: 4px 4px 4px 10px;
+    margin: 1px;
+}
+
+.alarm a:link,.alarm a:visited{ color: #B22222; }
+
+.b{
+	background-color: #DAE4C3;
+    border: 1px solid #6C950F;
+	margin: 1px;
+	padding: 4px 4px 4px 4px;
+}
+
+.bmenu{
+	background-color: #A9C173;
+    color: #000000;
+	margin: 1px;
+	padding: 4px 5px 4px 5px;
+}
+
+.c{
+	background-color: #DAE4C3;
+    border: 1px solid #6C950F;
+	margin: 1px;
+	padding: 3px 4px 4px 4px;
+}
+
+.clip{
+    color: #2F312A;
+	font-size: x-small;
+	background-color: #ADB59A;
+    border: 1px solid #717664;
+	padding: 4px 4px 4px 4px;
+    margin: 1px;
+}
+
+.end{ text-align: center; }
+
+.fmenu{
+	background-color: #4F7B03;
+	color: #FFFFFF;
+	margin: 1px;
+	padding: 4px 5px 4px 5px;
+}
+
+.footer{
+    background-image: url(images/phdr.png);
+	background-color: #2C312D;
+	color: #FFFFFF;
+	margin: 1px;
+	padding: 4px 4px 4px 4px;
+}
+
+.footer a:link,.footer a:visited{ color: #FFFFFF; text-decoration: none; }
+
+.footer a:hover{color: #2C312D; background-color: #ffffff; margin: 1px; padding: 3px 4px 3px 4px; border-radius: 7px;}
+
+.func{
+	border-left: 4px solid #6C950F;
+	color: #6C950F;
+	font-size: x-small;
+	margin-top: 4px;
+	margin-left: 2px;
+	padding-left: 4px;
+}
+
+.gmenu{
+	background-color: #6C950F;
+    color: #FFFFFF;
+	margin: 1px;
+	padding: 4px 5px 4px 5px;
+}
+
+.gray{ color: #586776; }
+
+.green, .green a:link, .green a:visited{ color: green; }
+
+.header{
+	background-color: #2C312D;
+    background-image: url(images/header.png);
+	color: #FFFFFF;
+    border-radius: 10px 10px 0px 0px;
+	margin: 1px;
+	padding: 6px 6px 6px 12px;
+}
+
+.left{ float: left; }
+
+.list1{
+	background-color: #DAE4C3;
+    border: 1px solid #6C950F;
+	margin: 1px;
+	padding: 4px 4px 4px 4px;
+}
+
+.list2{
+	background-color: #DAE4C3;
+    border: 1px solid #6C950F;
+	margin: 1px;
+	padding: 3px 4px 4px 4px;
+}
+
+.maintxt{
+	border-left: 4px solid #2C312D;
+	margin: 0px;
+	padding: 0px;
+}
+
+.menu{
+	background-color: #DAE4C3;
+	margin: 1px;
+	padding: 4px 4px 4px 4px;
+}
+
+.news{
+	background-color: #BED095;
+    color: #253305;
+	font-size: x-small;
+	padding: 4px 4px 4px 4px;
+    margin: 1px;
+}
+
+.phdr{
+    background-image: url(images/phdr.png);
+	background-color: #2C312D;
+    color: #FFFFFF;
+	padding: 4px 4px 4px 4px;
+	margin: 1px;
+}
+
+.phdr a:link,.phdr a:visited{ color: #FFFFFF; text-decoration: none; }
+
+.phdr a:hover{ text-decoration: underline; }
+
+.phpcode{
+	background-color: #BED095;
+	border: 1px dotted #84A637;
+	margin: 4px 0px 1px 0px;
+	padding: 0px 2px 0px 2px;
+}
+
+.quote{
+	border-left: 4px solid #c0c0c0;
+	color: #878787;
+	font-size: x-small;
+	padding: 2px 0px 2px 4px;
+	margin-left: 2px;
+}
+
+.red, .red a:link, .red a:visited{ color: #FF0000; }
+
+.reply{
+	border-left: 4px solid #4F7B03;
+	color: #355302;
+	padding: 2px 0px 2px 4px;
+}
+
+.rmenu{
+	background-color: #831F2B;
+	margin: 1px;
+	padding: 4px 4px 4px 4px;
+}
+
+.status{ color: #4F7B03; font-weight: bold; font-size: x-small; padding-left: 0px }
+
+.sub{
+	border-top: 1px dotted #6C950F;
+	font-size: x-small;
+	margin-top: 4px;
+}
+
+.tmn{
+	background-color: #4F7B03;
+    background-image: url(images/tmn.png);
+	color: #FFFFFF;
+    border-radius: 0px 0px 10px 10px;
+	margin: 1px;
+	padding: 5px 5px 5px 10px;
+}
+
+.tmn a:link,.tmn a:visited,.fmenu a:link,.fmenu a:visited{ color: #FFFFFF; text-decoration: none; }
+
+.tmn a:hover,.fmenu a:hover{ color: #2C312D; background-color: #ffffff; margin: 1px; padding: 3px 4px 3px 4px; border-radius: 7px; }
+
+.line {
+    width: 454px;
+}
+
+.left_block {
+    width: 170px;
+    float: left;
+    padding: 1px;
+}
+
+.right_block {
+    width: 170px;
+    float: right;
+    padding: 1px;
+}
+
+.menu_block {
+    float: left;
+    width: 454px;
+    padding: 1px;
+}
+
+.phdr_left{
+    background-image: url(images/phdr.png);
+	background-color: #2C312D;
+    color: #FFFFFF;
+	padding: 4px 4px 4px 10px;
+    border-radius: 10px 0px 0px 10px;
+	margin: 1px;
+}
+
+.phdr_left a:link,.phdr_left a:visited{ color: #FFFFFF; text-decoration: none; }
+
+.phdr_left a:hover{ color: #2C312D; background-color: #ffffff; margin: 1px; padding: 3px 4px 3px 4px; border-radius: 7px; }
+
+.menu_left{
+	background-color: #DAE4C3;
+	margin: 1px 1px 1px 10px;
+	padding: 4px 4px 4px 4px;
+}
+
+.footer_left{
+    background-image: url(images/phdr.png);
+	background-color: #2C312D;
+    border-radius: 10px 0px 0px 10px;
+	color: #FFFFFF;
+	margin: 1px;
+	padding: 4px 4px 4px 10px;
+}
+
+.footer_left a:link,.footer_left a:visited{ color: #FFFFFF; text-decoration: none; }
+
+.footer_left a:hover{ color: #2C312D; background-color: #ffffff; margin: 1px; padding: 3px 4px 3px 4px; border-radius: 7px; }
+
+.bmenu_left{
+	background-color: #A9C173;
+    color: #000000;
+	margin: 1px 1px 1px 10px;
+	padding: 4px 5px 4px 5px;
+}
+
+.gmenu_left{
+	background-color: #6C950F;
+    color: #FFFFFF;
+	margin: 1px 1px 1px 10px;
+	padding: 4px 5px 4px 5px;
+}
+
+.phdr_right{
+    background-image: url(images/phdr.png);
+	background-color: #2C312D;
+    color: #FFFFFF;
+	padding: 4px 4px 4px 10px;
+    border-radius: 0px 10px 10px 0px;
+	margin: 1px;
+}
+
+.phdr_right a:link,.phdr_right a:visited{ color: #FFFFFF; text-decoration: none; }
+
+.phdr_right a:hover{ color: #2C312D; background-color: #ffffff; margin: 1px; padding: 3px 4px 3px 4px; border-radius: 7px; }
+
+.menu_right{
+	background-color: #DAE4C3;
+	margin: 1px 10px 1px 1px;
+	padding: 4px 4px 4px 4px;
+}
+
+.footer_right{
+    background-image: url(images/phdr.png);
+	background-color: #2C312D;
+    border-radius: 0px 10px 10px 0px;
+	color: #FFFFFF;
+	margin: 1px;
+	padding: 4px 4px 4px 10px;
+}
+
+.footer_right a:link,.footer_right a:visited{ color: #FFFFFF; text-decoration: none; }
+
+.footer_right a:hover{ color: #2C312D; background-color: #ffffff; margin: 1px; padding: 3px 4px 3px 4px; border-radius: 7px; }
+
+.bmenu_right{
+	background-color: #A9C173;
+    color: #000000;
+	margin: 1px 10px 1px 1px;
+	padding: 4px 5px 4px 5px;
+}
+
+.gmenu_right{
+	background-color: #6C950F;
+    color: #FFFFFF;
+	margin: 1px 10px 1px 1px;
+	padding: 4px 5px 4px 5px;
+}
+
+.text_menu {
+    text-shadow: 2px 2px 0px #eee, 3px 3px 0px #707070;
+    text-align: center;
+}
+
+.niz {
+    text-align: center;
+    font-size: x-small;
+}
+
+/*
+
+Зы энд О_о
+
+*/

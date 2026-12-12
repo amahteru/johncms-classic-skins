@@ -1,0 +1,389 @@
+/*
+
+    Design by K1p
+    Icq: 83-900-16
+
+*/
+
+body {
+    background-color: #030303;
+    color: #c6c6c6;
+    font-family: Arial, Tahoma, sans-serif;
+    font-size: small;
+    margin: auto;
+    padding: 0px;
+    max-width: 450px;
+    background-image: url(images/bg.gif);
+}
+
+form {
+    font-size: small;
+    margin: 0px;
+    padding: 0px;
+}
+
+h3 {
+    margin: 0px;
+    padding: 0px 0px 2px 0px;
+}
+
+hr {
+    border: 0px;
+    border-top: 1px solid gray;
+    margin: 0px;
+}
+
+p {
+    margin-bottom: 6px;
+    margin-top: 6px;
+}
+
+textarea {
+    width: 98%;
+}
+
+ul {
+    margin: 0px;
+    padding-left: 20px;
+}
+
+a:link, a:visited {
+    text-decoration: none;
+    color: #c9c625;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: #c9c625;
+}
+
+input {
+    background-color: #35706d;
+    border: 1px solid #052427;
+    margin: 3px;
+    padding: 3px;
+    color: #ffffff;
+}
+
+input:hover {
+    background-color: #57b8b0;
+    border: 1px solid #052427;
+    margin: 3px;
+    padding: 3px;
+    color: #ffffff;
+}
+
+input:focus {
+    background-color: #57b8b0;
+    border: 1px solid #052427;
+    margin: 3px;
+    padding: 3px;
+    color: #ffffff;
+}
+
+textarea, select {
+    color: #6d6d6d;
+    background-color: #ececec;
+    margin: 1px;
+    padding: 1px;
+    border: 1px solid #377270;
+}
+
+textarea:hover, select:hover {
+    color : #755168;
+    background-color : #ececec;
+    margin: 1px;
+    padding: 1px;
+    border: 1px solid #58b9af;
+}
+
+textarea:focus, select:focus {
+    color: #755168;
+    background-color: #ececec;
+    margin: 1px;
+    padding: 1px;
+    border: 1px solid #58b9af;
+}
+
+.maintxt {
+    background-color: #030303;
+    box-shadow: 0px 0px 10px #3d7676;
+}
+
+.header {
+    background-color: #000000;
+    padding: 2px 5px 5px 65px;
+    margin: 0px 0px 1px 0px;
+    color: #ffffff;
+    position: relative;
+    background-image: url(images/header2.png);
+    background-position: top;
+    background-repeat: no-repeat;
+    font-weight: bold;
+    text-shadow: 1px 1px 1px #000000;
+}
+
+.headerimg {
+    background-image: url(images/header.gif);
+    background-repeat: no-repeat;
+    display: block;
+    position: absolute;
+    height: 45px;
+    width: 60px;
+    top: 5px;
+    left: 0px;
+}
+
+.tmn {
+    background-color: #000000;
+    padding: 5px;
+    margin: 1px 0px 1px 0px;
+    border-top: 3px dotted #68b3a7;
+    border-bottom: 3px dotted #68b3a7;
+    background-image: url(images/tmn.gif);
+    background-position: center;
+    background-repeat: no-repeat;
+    text-align: center;
+    color: #dadbdf;
+}
+
+.tmn a:link, .tmn a:visited {
+    color: #dadbdf;
+}
+
+.tmn a:hover {
+    color: #c9c625;
+}
+
+.phdr {
+    background-color: #182724;
+    padding: 5px 5px 5px 22px;
+    margin: 1px 0px 1px 0px;
+    color: #9fa5a5;
+    border-bottom: 2px solid #32695c;
+    background-image: url(images/phdr.gif);
+    background-position: left;
+    background-repeat: no-repeat;
+}
+
+.menu {
+    background-color: #121413;
+    padding: 4px;
+    margin: 1px 0px 1px 0px;
+}
+
+.sitemap {
+    margin: 1px 0px 1px 0px;
+    padding: 2px;
+    font-size: xx-small;
+    height: 38px;
+    overflow: auto;
+}
+
+.fmenu {
+    background-color: #000000;
+    padding: 5px;
+    margin: 1px 0px 1px 0px;
+    color: #dadbdf;
+}
+
+.footer {
+    background-color: #000000;
+    padding: 5px;
+    margin: 1px 0px 1px 0px;
+    border-top: 3px dotted #68b3a7;
+    border-bottom: 3px dotted #68b3a7;
+    background-image: url(images/tmn.gif);
+    background-position: center;
+    background-repeat: no-repeat;
+    text-align: center;
+    color: #dadbdf;
+}
+
+.footer a:link, .footer a:visited {
+    color: #dadbdf;
+}
+
+.footer a:hover {
+    color: #c9c625;
+}
+
+.end {
+    text-align: center;
+    padding: 4px;
+}
+
+.list1 {
+    background-color: #121413;
+    padding: 4px;
+    margin: 1px 0px 1px 0px;
+}
+
+.list2 {
+    background-color: #181a19;
+    padding: 4px;
+    margin: 1px 0px 1px 0px;
+}
+
+.sub {
+    border-top: 1px dotted #326b5f;
+    padding: 4px 0px 0px 0px;
+    margin: 4px 0px 0px 0px;
+    font-size: x-small;
+    color: #435d58;
+}
+
+.gray {
+    color: #435d58;
+}
+
+.gmenu {
+    background-color: #181a19;
+    padding: 5px;
+    margin: 1px 0px 1px 0px;
+}
+
+.status {
+    color: #5faa29;
+    font-weight: bold;
+    font-size: x-small;
+}
+
+.green {
+    color: #5faa29;
+}
+
+.red, .red a {
+    color: #e80606;
+}
+
+.reply {
+    border-left: 4px solid #83eded;
+    color: #83eded;
+    padding: 0px 4px 0px 4px;
+    margin: 4px 0px 4px 0px;
+}
+
+.greply {
+    border-left: 4px solid #83eded;
+    color: #83eded;
+    padding: 0px 4px 0px 4px;
+    margin: 4px 0px 4px 0px;
+}
+
+.topmenu {
+    background-color: #121413;
+    padding: 2px 4px 2px 4px;
+    margin: 1px 0px 1px 0px;
+    font-size: x-small;
+}
+
+.rmenu {
+    background-color: #48819b;
+    padding: 5px;
+    margin: 1px 0px 1px 0px;
+    border-bottom: 2px solid #1d6485;
+    color: #f3f3f3;
+}
+
+.rmenu a {
+    color: #87cded;
+}
+
+.func {
+    border-left: 4px solid #83eded;
+    color: #83eded;
+    padding: 0px 4px 0px 4px;
+    margin: 5px;
+    font-size: x-small;
+}
+
+.func a {
+    color: #83eded;
+}
+
+.alarm {
+    background-color: #b72626;
+    padding: 5px;
+    margin: 1px 0px 1px 0px;
+    color: #f0f0f0;
+    border-bottom: 2px solid #880f0f;
+}
+
+.alarm a {
+    color: #ffbbbb;
+}
+
+.bmenu {
+    background-color: #181a19;
+    padding: 5px;
+    margin: 1px 0px 1px 0px;
+}
+
+.user {
+    background-color: #181a19;
+    padding: 5px;
+    margin: 1px 0px 1px 0px;
+}
+
+.logo {
+    padding: 0px;
+    margin: 0px;
+    background-image: url(images/lg.png);
+    background-position: bottom;
+    background-repeat: no-repeat;
+    text-align: center;
+}
+
+.quote {
+    border-left: 4px solid #83eded;
+    color: #83eded;
+    padding: 0px 4px 0px 4px;
+    margin: 4px 0px 4px 0px;
+    font-size: x-small;
+}
+
+.phpcode {
+    border: 2px dashed #83eded;
+    padding: 4px;
+    margin: 2px 0px 2px 0px;
+    background-color: #8ca4a4;
+}
+
+.news{
+    background-color: #181a19;
+    padding: 5px;
+    margin: 1px 0px 1px 0px;
+    border-bottom: 2px solid #5abbaf;
+    font-size: x-small;
+}
+
+.bblist {
+    color: #c4fdfd;
+    background: transparent url(../../images/dot.gif) no-repeat left;
+    padding: 0px 0px 0px 10px;
+}
+
+.currentpage {
+    background-color: #769696;
+    border: 1px solid #365151;
+    padding: 0px 5px 0px 5px;
+}
+
+a.pagenav {
+    border: 1px solid #365151;
+    padding: 0px 3px 0px 3px;
+    text-decoration: none;
+}
+
+a.pagenav:hover {
+    background-color: #769696;
+    border: 1px solid #365151;
+}
+
+/*
+
+    Design by K1p
+    Icq: 83-900-16
+
+*/
