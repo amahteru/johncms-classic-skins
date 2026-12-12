@@ -44,7 +44,7 @@
 | [GanzhaStyle_by_XaOS](usable/patched/GanzhaStyle_by_XaOS/) | XaOS | 补了 .b .c |
 | [lite-green](usable/patched/lite-green/) | — | 补了 .b .c |
 | [blek](usable/patched/blek/) | — | 补了 .red .green .b .c |
-| [blue_panel](usable/patched/blue_panel/) | — | 去掉了 rmenu.gif、op.gif、tz.gif 末尾多余的一帧；logo 是作者留的 TEST.RU 占位图 |
+| [blue_panel](usable/patched/blue_panel/) | — | rmenu.gif、op.gif、tz.gif 去掉了损坏的多余帧，只保留第一帧；logo 是作者留的 TEST.RU 占位图 |
 
 ### 缺原版 logo
 
@@ -67,7 +67,7 @@
 | 皮肤 | 作者 | 说明 |
 |---|---|---|
 | [Chocolate](minor-issues/Chocolate/) | Z3RO (shapy.us) | 只有 logo.png，没有 logo.gif |
-| [blue_panel](minor-issues/blue_panel/) | — | rmenu.gif 等 3 张 GIF 末尾多一帧，出错和提醒框会闪黑条（修好的在 usable/patched/）；logo 是 TEST.RU 占位图 |
+| [blue_panel](minor-issues/blue_panel/) | — | rmenu.gif 等 3 张 GIF 带损坏的多余帧，出错框、提醒框和话题图标会闪黑（修好的在 usable/patched/）；logo 是 TEST.RU 占位图 |
 | [catroxs-web](minor-issues/catroxs-web/) | catroxs.org | catroxs-wap 的电脑版，缺 down.png；logo 是作者站点 catroxs.org 的标志 |
 | [wblue](minor-issues/wblue/) | — | 6.x 皮肤，没带图标；logo 是 WMAB.Ru 站点的标志 |
 | [wgreen](minor-issues/wgreen/) | — | 6.x 皮肤，没带图标；logo 是 WMAB.Ru 站点的标志 |
