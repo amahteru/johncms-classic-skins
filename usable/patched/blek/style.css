@@ -1,0 +1,83 @@
+
+
+body {
+    background-color: #000000;
+    color: #0000CD;
+    font-family: Arial, Tahoma, sans-serif;
+    font-size: small;
+    margin: 0px;
+    padding: 0px;
+}
+
+form {font-size: small;margin: 0px;padding: 0px;}
+
+textarea {border-radius:5px;
+border: 1px solid #4747AB;
+margin: 3px;}
+select 
+{
+border: 1px solid #4747AB;
+}
+input {
+border: 1px solid #4747AB;
+}
+input[type=submit] 
+{
+padding: 1px;margin: 2px;
+background: #4747AB;
+border: 1px solid #4747AB;
+color: #0000;
+font-size: 11px;border-radius: 4px;
+}
+input[type="submit"]:hover 
+{
+background: #4747AB;
+border: 1px solid #4747AB;
+color: #fff;
+margin: 1px 0;
+margin: 2px;
+font-size: 11px;border-radius: 4px;}
+h3 {margin: 0;padding: 0;padding-bottom: 2px;}
+hr {border: 0;border-top: 1px solid gray;margin: 0;}
+p {margin-bottom: 6px;margin-top: 6px;}
+ul {margin: 0;padding-left: 20px;}
+
+.alarm {background-color: #353535;border: 1px solid white;color: #4747AB;font-weight: bold;padding: 3px 0px 3px 4px;}
+.bmenu {background-color: #353535;border: 1px solid white;margin: 0px;padding: 2px 4px 4px 4px;}
+.clip {background-color: #353535;border: 1px solid white;color: #4747AB;font-size: x-small;padding: 4px 4px 8px 4px;}
+.end {text-align: center;}
+.fmenu {background-color: #353535;border-bottom: 1px solid #000;color: #4747AB;margin: 0px;padding: 5px 0px 5px 4px;}
+.footer, .header {background-color: #000000;background-image: url(images/foot.png);border-bottom: 1px solid #4747AB;color: #22f;border-top: 1px solid #4747AB;margin: 0px;padding: 3px 0px 4px 4px;}
+.footer a, .header  a{color: #000;}
+.func {border-left: 4px solid #353535;color: #757575;font-size: x-small;margin-left: 2px;margin-top: 4px;padding-left: 4px;}
+.gmenu {background-color: #686868;border: 1px solid white;margin: 0px;padding: 3px 4px 3px 4px;}
+.user {background-color: #686868;border: 1px solid white;margin: 0px;padding: 3px 4px 3px 4px;}
+.gray {color: #686868;}
+.hdr {background-color: #f1f1f1;border-bottom: 1px solid #595959;font-weight: bold;padding-left: 2px;}
+.left {float: left;}
+.list1, .b {background-color: #353535;border: 1px solid white;margin: 0px;padding: 3px 4px 4px 4px;}
+.list2, .c {background-color: #353535;border: 1px solid white;margin: 0px;padding: 3px 4px 4px 4px;}
+.maintxt {background: #353535;font-weight: normal;margin: 0px;padding: 4px 4px 4px 4px;}
+.menu {background-color: #353535;border: 1px solid white;margin: 0px;padding: 3px 4px 3px 4px;}
+.news {background-color: #353535;border: 1px solid white;color: #333333;font-size: x-small;padding: 3px 4px 4px 4px;}
+.phdr {background: #cee3f9 url(images/phdr.png) repeat-x top;border: 1px solid #7fb0da;padding: 3px 4px 3px 4px;}
+.phpcode {background-color: #353535;border: 1px dotted #9FAEBB;margin-top: 4px;padding: 0px 2px 0px 2px;}
+.quote {border-left: 4px solid #353535;color: #4747AB;font-size: x-small;margin-left: 2px;padding: 2px 0px 2px 4px;}
+.reply {border-left: 4px solid #353535;color: #4747AB;padding: 2px 0px 2px 4px;}
+.reply a:link, .reply a:visited{color: #353535}
+.greply {border-left: 4px solid #353535;color: #4747AB;padding: 2px 0px 2px 4px;}
+.greply a:link, .greply a:visited{color: #4747AB}
+.rmenu {background-color: #353535;border: 1px solid white;margin: 0px;padding: 2px 0px 3px 4px;}
+.status {color: #353535;font-size: x-small;font-weight: bold;padding-left: 0px;}
+.sub {border-top: 1px dotted #c6c17f;font-size: x-small;margin-top: 4px;}
+.sub a:link, .sub a:visited { }
+.tmn {background-color: #7B7B7B;border-top: 1px solid #fff;color: #2d83da;margin: 0px;padding: 5px 0px 5px 4px;}
+.topmenu {background-color: #4747AB;font-size: x-small;padding: 2px 4px 3px 4px;margin-bottom: 1px;border-bottom: 1px solid #5385b8;border-right: 1px solid #5385b8;border-left: 1px solid #5385b8}
+
+a {color: #4747AB;text-decoration: none;}
+a:hover {color: #4747AB;border-bottom-style : dotted;border-bottom-width : 1px;}
+
+.sitemap {font-size: xx-small;position: relative;width: 100%;height: 38px;z-index: 1;overflow: auto;}
+
+.green, .green a:link, .green a:visited{ color: green; }
+.red, .red a:link, .red a:visited{ color: #FF0000; }

@@ -15,7 +15,7 @@
 | 分类 | 目录 | 数量 | 说明 |
 |---|---|---|---|
 | 原版直接可用 | [`usable/original/`](usable/original/) | 8 | 原版完整，3.2.2 用到的样式和图片都齐全。 |
-| 补全样式后可用 | [`usable/patched/`](usable/patched/) | 6 | 原版只缺 .b/.c（后台广告管理页）或红字绿字；用皮肤自己的 .list1/.list2 和官方 3.2.2 的红绿色补上，不引入新颜色。未改动的原版在 missing-styles/。 |
+| 补全样式后可用 | [`usable/patched/`](usable/patched/) | 7 | 原版只缺 .b/.c（后台广告管理页）或红字绿字；用皮肤自己的 .list1/.list2 和官方 3.2.2 的红绿色补上，不引入新颜色。未改动的原版在 missing-styles/。 |
 | 缺原版 logo | [`needs-logo/`](needs-logo/) | 8 | 样式齐全，但原版 logo 已失传或本来就没有；越南合集里的 logo 被替换成了 GiaiTriTQ 的图，原样保留。 |
 | 有小问题 | [`minor-issues/`](minor-issues/) | 2 | 样式齐全，但署名被改过或 logo 文件格式不对。 |
 | 缺样式 | [`missing-styles/`](missing-styles/) | 17 | 缺 3.2.2 代码用到的部分样式，原样保留。 |
@@ -37,7 +37,7 @@
 | [default_mod_kip](usable/original/default_mod_kip/) | kip | johncms.com 论坛附件（Wayback Machine 存档） | — | — |
 | [prostreet_mod_kip](usable/original/prostreet_mod_kip/) | kip | johncms.com 论坛附件（Wayback Machine 存档） | — | — |
 
-## 补全样式后可用（`usable/patched/`，6 套）
+## 补全样式后可用（`usable/patched/`，7 套）
 
 原版只缺 .b/.c（后台广告管理页）或红字绿字；用皮肤自己的 .list1/.list2 和官方 3.2.2 的红绿色补上，不引入新颜色。未改动的原版在 missing-styles/。
 
@@ -49,6 +49,7 @@
 | [gray_by_gaucer](usable/patched/gray_by_gaucer/) | Gaucer | johncms.com 论坛附件（Wayback Machine 存档） | — | — |
 | [GanzhaStyle_by_XaOS](usable/patched/GanzhaStyle_by_XaOS/) | XaOS | johncms.com 论坛附件（Wayback Machine 存档） | — | 原发布还附带改过的 head.php/end.php，未收录 |
 | [lite-green](usable/patched/lite-green/) | 不详 | johncms.com 论坛附件（Wayback Machine 存档） | — | logo 为官方 default 的 logo |
+| [blek](usable/patched/blek/) | 不详 | johncms.com 论坛附件（Wayback Machine 存档） | — | — |
 
 ## 缺原版 logo（`needs-logo/`，8 套）
 
@@ -86,7 +87,7 @@
 | [gray_by_gaucer](missing-styles/gray_by_gaucer/) | Gaucer | johncms.com 论坛附件（Wayback Machine 存档） | `.b`(14)、`.c`(12) | 未补全的原版，补全版见 usable/patched/ |
 | [GanzhaStyle_by_XaOS](missing-styles/GanzhaStyle_by_XaOS/) | XaOS | johncms.com 论坛附件（Wayback Machine 存档） | `.b`(14)、`.c`(12) | 未补全的原版，补全版见 usable/patched/。原发布还附带改过的 head.php/end.php，未收录 |
 | [lite-green](missing-styles/lite-green/) | 不详 | johncms.com 论坛附件（Wayback Machine 存档） | `.b`(14)、`.c`(12) | 未补全的原版，补全版见 usable/patched/。logo 为官方 default 的 logo |
-| [blek](missing-styles/blek/) | 不详 | johncms.com 论坛附件（Wayback Machine 存档） | `.red`(49)、`.green`(24)、`.b`(14)、`.c`(12) | — |
+| [blek](missing-styles/blek/) | 不详 | johncms.com 论坛附件（Wayback Machine 存档） | `.red`(49)、`.green`(24)、`.b`(14)、`.c`(12) | 未补全的原版，补全版见 usable/patched/ |
 | [2011](missing-styles/2011/) | Mad (wapdiz.ru) | 越南皮肤合集（Top9xy，2011） | `.maintxt`(1) | 原版压缩包 2011_jc3.zip 已失传，logo 被替换 |
 | [lightgreen](missing-styles/lightgreen/) | als | 越南皮肤合集（Top9xy，2011） | `.sub`(20)、`.header`(1) | 没有 logo.gif；2.x 时代的皮肤，官方 2.4.0 有原版 logo |
 | [awab_design](missing-styles/awab_design/) | nikeL (awab.us) | johncms.com 论坛附件（Wayback Machine 存档） | `.gmenu`(80)、`.left`(31)、`.news`(1)、`.header`(1)、`.hdr`(1) | 没有 logo.gif；CSS 中声明 All rights reserved |
