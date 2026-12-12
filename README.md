@@ -10,9 +10,9 @@
 
 | 目录 | 含义 | 数量 |
 |---|---|---|
-| [`usable/original/`](usable/original/) | 原版直接可用 | 9 |
+| [`usable/original/`](usable/original/) | 原版直接可用 | 8 |
 | [`usable/patched/`](usable/patched/) | 补全样式后可用 | 8 |
-| [`needs-logo/`](needs-logo/) | 缺原版 logo | 10 |
+| [`needs-logo/`](needs-logo/) | 缺原版 logo | 11 |
 | [`minor-issues/`](minor-issues/) | 有小问题 | 5 |
 | [`missing-styles/`](missing-styles/) | 缺样式 | 30 |
 | [`not-recommended/`](not-recommended/) | 不建议 | 14 |
@@ -28,11 +28,10 @@
 | [blurange](usable/original/blurange/) | Mad (wapdiz.ru) | — |
 | [john3.0](usable/original/john3.0/) | Mad (wapdiz.ru) | — |
 | [skivior](usable/original/skivior/) | Mad (wapdiz.ru) | — |
-| [Cuhyc_red](usable/original/Cuhyc_red/) | cuHyc | 用合集内的原始备份还原 |
 | [Vangel](usable/original/Vangel/) | Vangel (youfeat.ru) | — |
 | [default_mod_kip](usable/original/default_mod_kip/) | kip | — |
 | [prostreet_mod_kip](usable/original/prostreet_mod_kip/) | kip | — |
-| [catroxs-wap](usable/original/catroxs-wap/) | catroxs.org | 图片沿用 blackwap |
+| [catroxs-wap](usable/original/catroxs-wap/) | catroxs.org | 图片沿用 blackwap；logo 是作者站点 catroxs.org 的标志 |
 
 ### 补全样式后可用
 
@@ -45,12 +44,13 @@
 | [GanzhaStyle_by_XaOS](usable/patched/GanzhaStyle_by_XaOS/) | XaOS | 补了 .b .c |
 | [lite-green](usable/patched/lite-green/) | — | 补了 .b .c |
 | [blek](usable/patched/blek/) | — | 补了 .red .green .b .c |
-| [blue_panel](usable/patched/blue_panel/) | — | 去掉了 rmenu.gif、op.gif、tz.gif 末尾多余的一帧 |
+| [blue_panel](usable/patched/blue_panel/) | — | 去掉了 rmenu.gif、op.gif、tz.gif 末尾多余的一帧；logo 是作者留的 TEST.RU 占位图 |
 
 ### 缺原版 logo
 
 | 皮肤 | 作者 | 说明 |
 |---|---|---|
+| [Cuhyc_red](needs-logo/Cuhyc_red/) | cuHyc | 合集内备份还原的版本，logo 是越南网站 ddviet.com 的标志 |
 | [streloy](needs-logo/streloy/) | — | 原版就没有 logo |
 | [Konnon](needs-logo/Konnon/) | — | logo 被替换 |
 | [XanhVIP](needs-logo/XanhVIP/) | — | logo 被替换 |
@@ -59,7 +59,7 @@
 | [light4.0.0](needs-logo/light4.0.0/) | — | logo 被替换 |
 | [trang](needs-logo/trang/) | 很可能是 Mad (wapdiz.ru) | 没有 logo |
 | [blue](needs-logo/blue/) | Savab (savab.org.ru) | 没有 logo，引用外站图片 |
-| [facebook](needs-logo/facebook/) | Mackie | logo 来历不明，署名被改过 |
+| [facebook](needs-logo/facebook/) | Mackie | logo 是越南网站 WapNhanh 的标志，署名被改过 |
 | [sang](needs-logo/sang/) | Mad (wapdiz.ru) | blurange 的越南扩展版，logo 被替换 |
 
 ### 有小问题
@@ -67,10 +67,10 @@
 | 皮肤 | 作者 | 说明 |
 |---|---|---|
 | [Chocolate](minor-issues/Chocolate/) | Z3RO (shapy.us) | 只有 logo.png，没有 logo.gif |
-| [blue_panel](minor-issues/blue_panel/) | — | rmenu.gif 等 3 张 GIF 末尾多一帧，出错和提醒框会闪黑条（修好的在 usable/patched/） |
-| [catroxs-web](minor-issues/catroxs-web/) | catroxs.org | catroxs-wap 的电脑版，缺 down.png |
-| [wblue](minor-issues/wblue/) | — | 6.x 皮肤，没带图标 |
-| [wgreen](minor-issues/wgreen/) | — | 6.x 皮肤，没带图标 |
+| [blue_panel](minor-issues/blue_panel/) | — | rmenu.gif 等 3 张 GIF 末尾多一帧，出错和提醒框会闪黑条（修好的在 usable/patched/）；logo 是 TEST.RU 占位图 |
+| [catroxs-web](minor-issues/catroxs-web/) | catroxs.org | catroxs-wap 的电脑版，缺 down.png；logo 是作者站点 catroxs.org 的标志 |
+| [wblue](minor-issues/wblue/) | — | 6.x 皮肤，没带图标；logo 是 WMAB.Ru 站点的标志 |
+| [wgreen](minor-issues/wgreen/) | — | 6.x 皮肤，没带图标；logo 是 WMAB.Ru 站点的标志 |
 
 ### 缺样式
 
