@@ -1,0 +1,19 @@
+a:link {color:#999999;text-decoration:none;} 
+a.visited {color:#999999;text-decoration:none;}
+a.active {color:red;text-decoration:underline;}
+a:hover {font-size:11;color:red;text-decoration:underline;background-color:black;}
+body { margin:0;padding:0;font-size:10pt;font-family:arial;max-width:400px;background-color:black;border-style:solid;border-color:red;border-width:1;color:orange;}
+.header {background-image:url("images/bg.gif"); border-style:solid; border-left-color:transparent;  border-right-color:transparent; border-top-color:red; border-bottom-color:red; color:red; padding:5;border-width:1;}
+.tmn {text-align:center;border-style:solid; border-left-color:transparent;  border-right-color:transparent; border-top-color:red; border-bottom-color:red; color:red; padding:5;border-width:1;}
+.bmenu {text-align:center;border-style:solid; border-left-color:transparent;  border-right-color:transparent; border-top-color:red; border-bottom-color:red; color:red; padding:5;border-width:1;color:orange; }
+.rmenu {text-align:center;background-image:url("images/bg.gif");padding:5;border-style:solid; border-left-color:transparent;  border-right-color:transparent; border-top-color:red; border-bottom-color:lime; color:red; ;border-width:1;
+}
+.menu {background-image:url("images/1.gif");padding:3;}
+.gmenu {font-size:10;border-style:solid; border-left-color:transparent;  border-right-color:transparent; border-top-color:red; border-bottom-color:red; color:red; padding:5;border-width:1;}
+
+.fmenu {text-align:center;border-style:solid; border-left-color:transparent;  border-right-color:transparent; border-top-color:red; border-bottom-color:red; color:red; padding:5;border-width:1;}
+.footer {font-size:11;border-style:solid; border-left-color:transparent;  border-right-color:transparent; border-top-color:red; border-bottom-color:red; color:red; padding:5;border-width:1;background-image:url ("images/bg.gif");}
+.phdr {text-align:center;background-image:url ("images/1.gif");border-style:solid; border-left-color:transparent;  border-right-color:transparent; border-top-color:red; border-bottom-color:red; color:red; padding:5;border-width:1;}
+.status {font-size:10;color:gold;}
+.reply {font-size:10;color:red;}
+.c {color:purple;}

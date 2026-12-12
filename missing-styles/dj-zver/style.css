@@ -1,0 +1,134 @@
+a:link, a:visited { color: #f30; text-decoration: underline; background-color: transparent }
+
+a:hover{
+	color: #ff6600;
+	text-decoration: none;
+}
+
+a:active{
+	color: #666600;
+	text-decoration: underline;
+}
+
+body { color: #fff; font-size: small; font-family: Arial, Tahoma, sans-serif; background-color: #fff; background-image: url(b5g.gif); margin: 0; padding: 0 }
+
+form{
+	padding: 0px;
+	margin: 0px;
+	font-size: small;
+}
+
+hr{
+	margin: 0;
+	border: 0;
+	border-top: 1px solid gray;
+}
+
+.a { background-color: #fff; margin-bottom: 3px; padding: 2px; border: solid 1px #b5bec7 }
+
+.alarm { color: #fff; font-weight: bold; background-color: #ccc; padding: 3px 0 3px 4px; border: solid 1px white }
+
+.alarm a:link, .alarm a:visited { color: #fff; font-size: x-small }
+
+.b { background-color: #999; margin: 0; padding: 2px }
+
+.bmenu { color: #3f0; background-color: #6c6; background-image: url(header2.jpg); margin: 0; padding: 2px 4px 4px; border: solid 1px white }
+
+.c { color: #666; background-color: #999; margin: 0; padding: 2px }
+
+.end { color: #fff; background-color: #ccc; text-align: center }
+
+.fmenu { color: #fff; background-color: #586776; margin: 0; padding: 3px 1px 5px 3px }
+
+.footer { color: #d0d7dd; background-color: black; background-image: url(b5g.gif); margin: 0; padding: 3px 0 4px 4px; border-top: 4px ridge #6f0; border-bottom: 4px ridge #0f0 }
+
+.footer a:link, .footer a:visited{
+	color: #D2D2D2;
+	text-decoration: none;
+}
+
+.func { color: gray; padding: 2px 0 2px 4px; border-left: 4px ridge #6f0 }
+
+.gmenu { color: #666; background-color: #666; margin: 0; padding: 2px 0 3px 4px; border: solid 1px white }
+
+.hdr{
+	padding-left: 2px;
+	background-color: #f1f1f1;
+	font-weight: bold;
+	border-bottom: 1px solid #595959;
+}
+
+.header{
+	margin: 0px;
+	background-color: black;
+	color: #d0d7dd;
+	padding: 5px 0px 6px 4px;
+	border: 1px solid silver;
+	background-image: url(images/bg.gif);
+	border-top: 1px solid red;
+}
+
+.list1 { color: #06f; background-color: #fc0; margin: 0; padding: 3px 4px 4px; border: solid 1px white }
+
+.list2 { color: #fc0; background-color: #999; margin: 0; padding: 3px 4px 4px; border: solid 1px white }
+
+.maintxt{
+	margin: 0px;
+	font-weight: normal;
+	padding: 4px 4px 4px 4px;
+	border: 4px solid #586776;
+}
+
+.menu { color: #6f0; background-color: #666; margin: 0; padding: 2px 0 3px 4px; border: solid 1px white }
+
+.phdr { color: #6f0; background-color: #bfc6cf; background-image: url(header2.jpg); padding: 6px 0 8px 4px; border: solid 1px white }
+
+.quote{
+	font-size: x-small;
+	padding: 2px 0px 2px 4px;
+	color: #878787;
+	border-left: 3px solid #c0c0c0;
+}
+
+.red{
+	color: red;
+}
+
+.redhr{
+	margin: 0;
+	border: 0;
+	border-top: 3px solid red;
+}
+
+.reply { color: #6f0; padding: 2px 0 2px 4px; border-left: 4px ridge #6f0 }
+
+.rmenu { color: #f30; background-color: #6f0; margin: 0; padding: 2px 0 3px 4px; border: solid 1px white }
+
+.status { color: #6f0; font-weight: bold }
+
+.sub{
+	font-size: x-small;
+	border-top: 1px dotted #c6c17f;
+	padding: 0px 0px 0px 20px;
+	margin-top: 4px;
+}
+
+.sub a:link, .sub a:visited{
+	text-decoration: none;
+}
+
+.tmn { color: #6f0; background-color: #999; margin: 0; padding: 5px 0 5px 4px; border: groove 3px }
+
+.tmn a:link, .tmn a:visited, .fmenu a:link, .fmenu a:visited { color: #fff; text-decoration: none }
+
+.tmn a:hover, .fmenu a:hover{
+	text-decoration: underline;
+}
+
+.news{
+	font-size: x-small;
+	color: #333333;
+	padding: 3px 4px 4px 4px;
+	background-color: #EEEEEE;
+	border: 1px solid white;
+}

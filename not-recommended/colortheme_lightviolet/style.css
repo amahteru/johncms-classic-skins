@@ -1,0 +1,40 @@
+a:active{ text-decoration: none; color: #0a0; }
+
+body{
+	font-family: arial;
+	font-size: 12px;
+	color: #505050;
+	background-color: #fff;
+	background-attachment: fixed; 
+	background-position: 0;
+	background-position: 0 50%;
+	margin: 5px auto; 
+	max-width: 500px; 
+	border: solid 1px #555454;
+}
+
+hr{ margin: 0; border: 0; border-top: 1px solid #B730FF; }
+
+a:link,a:visited,a:hover{ text-decoration: none; color: #2C75B1; }
+
+.c{ background-color: #f3f3f3; }
+
+.footer{ color: #fff; background-color: #B730FF; height: 17px; }
+
+.footer a:link,.footer a:visited{ color: #fff; }
+
+.header{ background-color: #B730FF; height: 28px; color: #fff; }
+
+.maintxt{ font-weight: normal; font-size: 8pt; }
+
+.menu,.b,.e{ background-color: #fff; }
+
+.status{ color: #DAA520; }
+.phdr{
+	background-color: #D29FFF;
+	padding: 3px 0px 3px 2px;
+}
+.bmenu{
+	background-color: #D29FFF;
+	padding: 3px 0px 3px 2px;
+}

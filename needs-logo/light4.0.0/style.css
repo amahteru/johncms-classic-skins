@@ -1,0 +1,50 @@
+/*Тело*/
+body{background-color: #ffffff; color: #525252; font-family: Arial, Tahoma, sans-serif; font-size: small; margin: 0px; padding: 0px; max-width: 650px; margin: 1px auto;}
+a:link, a:visited, a:active{color: #94aa10; text-decoration: none;}
+a:hover{color: #ffa208; text-decoration: underline;}
+
+form{font-size: small; margin: 0px; padding: 0px;}
+h3{margin: 0; padding: 0; padding-bottom: 2px;}
+hr{border: 0; border-top: 1px solid gray; margin: 0;}
+p{margin-bottom: 6px; margin-top: 6px;}
+ul{margin: 0; padding-left: 20px;}
+
+.rmenu, .alarm{background-color: #ffc3c6; border: 1px dotted #ff9294; color: #ff3031; font-weight: bold; padding: 2px 0px 2px 4px; margin: 1px 0px 1px 0px;}
+.alarm a:link, .alarm a:visited{color: #ff3031;  font-size: x-small;}
+.red, .red a:link, .red a:visited{color: #ff3031;}
+.b, .list1, .news{background-color: #effbc6; margin: 1px 0px 1px 0px; padding: 2px; border: 1px dotted #adcb21;}
+.c, .list2, .user{background-color: #eff7bd; margin: 1px; padding: 2px; border: 1px dotted #adcb21;}
+
+.bmenu, .hdr, .phdr{background-color: #bdbabd; background-image: url(images/bmenu.png); background-position: 50% top; background-repeat: repeat-x; margin:  1px 0px 1px 0px; padding: 2px 4px 2px 4px; color: #fff; text-shadow: #9c9c9c 1px 1px 1px;}
+.bmenu a, .hdr a, .phdr a{ color: #fff; text-shadow: #9c9c9c 1px 1px 1px; border-bottom: 1px dotted #fff;}
+.gmenu, .clip{color: #738e00; background-color: #fff38c; border: 1px solid #ded373; margin: 1px 0px 1px 0px; padding: 2px 4px 2px 4px;}
+
+.end{text-align: center;}
+
+.tmn, .fmenu{background-color: #b5d718; background-image: url(images/tmn.png); background-position: 50% bottom; background-repeat: repeat-x; color: #fff; text-shadow: #add318 1px 1px; margin: 1px 0px 1px 0px; padding: 3px; border-bottom: 1px solid #bddb29;}
+.tmn a:link, .tmn a:visited, .fmenu a:link, .fmenu a:visited, .topmenu a:link, .topmenu a:visited{color: #738208; text-decoration: none; text-shadow: none; border-bottom: 1px dotted #b5d718;}
+.tmn a:hover, .fmenu a:hover{color: #ffa208; text-decoration: underline;}
+.header, .footer{background-color: #ffb600; background-image: url(images/header.png); background-position: 50% top; background-repeat: repeat-x; color: #fff; text-shadow: #ff9631 1px 1px 1px; margin: 1px 0px 1px 0px; padding: 6px 3px 4px 6px;}
+.footer a:link, .footer a:visited{color: #fff; text-shadow: #ff9631 1px 1px 1px; text-decoration: none; border-bottom: 1px dotted #fff;}
+
+.func{border-left: 4px solid #9acd32; color: #9c9c9c; font-size: x-small; margin-left: 2px; margin-top: 4px; padding-left: 4px;}
+
+.gray{color: #9c9c9c;}
+.green, .green a:link, .green a:visited{color: #4ac300;}
+.left{float: left;}
+
+.maintxt{border: 1px solid #cecece; font-weight: normal; margin: 2px; padding: 0px 1px 0px 1px;}
+.topmenu{background: url(images/topmenu.png) #cecece; background-position: 50% bottom; background-repeat: repeat-x; font-size: x-small; padding: 2px 4px 2px 4px; margin:  1px 0px 1px 0px; border: 1px solid #cecece;}
+.menu{background-color: #fff; border-bottom: 1px dotted #9c9c9c; margin: 1px 0px 1px 0px; padding: 2px 4px 2px 4px;}
+
+.phpcode{background-color: #E0E6E9; border: 1px dotted #9FAEBB; margin-top: 4px; padding: 0px 2px 0px 2px;}
+
+.quote{border-left: 4px solid #c0c0c0; color: #878787; font-size: x-small; margin-left: 2px; padding: 2px 0px 2px 4px;}
+.reply{border-left: 4px solid #ffb600; color: #EE0000; padding: 2px 0px 2px 4px;}
+.greply{border-left: 4px solid #ffb600; color: #4ac300; padding: 2px 0px 2px 4px;}
+.greply a:link, .greply a:visited{color: #008800;}
+.status{color: #ff9631; font-size: x-small; font-weight: bold; padding-left: 0px;}
+.sub{border-top: 1px dotted #adcb21; font-size: x-small; margin-top: 4px;}
+.sub a:link, .sub a:visited{ }
+
+.sitemap{font-size: xx-small; position: relative; width: 100%; height: 38px; z-index: 1; overflow: auto;}

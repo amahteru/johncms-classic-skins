@@ -1,0 +1,305 @@
+/*
+Style for Johncms by Killerok
+
+сайт -mobker.ru
+
+*/   
+
+
+
+body{
+background-color: #000000;
+    font-family: tahoma, arial, verdana, sans-serif, Lucida Sans;
+    max-width: 500px auto;
+    font-weight: small;
+    text-decoration: none;
+    font-size: small;
+  margin: auto;
+  padding: 0;
+}
+a:link, a:visited{ color: #339999; text-decoration: none; }
+a:hover{ color: red; text-decoration: underline; }
+a:active{ color: red; text-decoration: underline; }
+
+form{ font-size: small; margin: 0px; padding: 0px; }
+
+.header{ 
+  background: #616161; 
+    background: -moz-linear-gradient(top, #616161, #202020);
+    background: -webkit-gradient(linear, left top, left bottom, 
+                color-stop(0%,#616161), color-stop(100%,#202020));
+    background: -webkit-linear-gradient(top, #616161, #202020);
+    background: -o-linear-gradient(top, #616161, #202020); 
+    background: -ms-linear-gradient(top, #616161, #202020); 
+    background: linear-gradient(top, #616161, #202020);
+  border-bottom: 1px solid #383838;
+  color: #fff;
+  margin: 0;
+  padding: 3px 0 4px 4px;
+}
+
+
+.phdr {
+background-color: #0C0C0C;
+    text-align: left;
+    margin-top: 0px;
+    margin-bottom: 2px;
+    font-size: 14px;
+    font-family: Courier New;
+    color: #7A7A7A;
+    text-shadow: 0 0 9px #206793;
+}
+.phdr a {
+background-color: #0C0C0C;
+    color: #616161;
+    transition: all 500ms;
+    -moz-transition: all 500ms; /* Firefox 4 */
+    -webkit-transition: all 500ms; /* Safari and Chrome */
+    -o-transition: all 500ms; /* Opera */}
+
+.b{ background-color: #e5e5e5; margin: 0px; padding: 2px; }
+
+.bmenu{
+	
+color:#ffffff;
+	background-color: #0C0C0C;
+	border-top: 1px solid #ccc;
+	margin: 0px;
+	padding: 2px;
+}
+
+
+.end{ text-align: center; }
+
+.func{
+	border-left: 4px solid #339999;
+	color: #757575;
+	font-size: x-small;
+	margin-top: 4px;
+	margin-left: 2px;
+	padding-left: 4px;
+}
+
+
+.gray{ color: #7A7A7A;}
+
+.green, .green a:link, .green a:visited{ color: green; }
+
+
+
+.left{ float: left; }
+
+
+
+
+.menu{ 
+color:#ffffff;
+	background-color: #0C0C0C;
+	
+	margin: 0px;
+	padding: 2px;
+}
+
+
+
+.phpcode{
+	background-color: #dddddd;
+	border: 1px dotted #666;
+	margin-top: 4px;
+	padding: 0px 2px 0px 2px;
+	 max-width: auto;
+}
+
+.quote{
+	border-left: 4px solid #888888;
+	color: #666666;
+	font-size: x-small;
+	padding: 2px 0px 2px 4px;
+	margin-left: 2px;
+	border-bottom: 1px solid #888888;
+}
+
+.red, .red a:link, .red a:visited{ color: #ee0000; }
+
+.reply{
+	border-left: 3px solid #ee0000;
+	color: #ee0000;
+	padding: 2px 0px 2px 4px;
+}
+.maintxt { 
+color:#ffffff;
+	background-color: #0C0C0C;
+	
+	margin: 0px;
+	padding: 2px;} 
+
+.status{ color: #CD853F; font-weight: bold; font-size: x-small; padding-left: 0px }
+
+.sub{
+	border-top: 1px dotted #0C0C0C;
+	font-size: x-small;
+	margin-top: 4px;
+}
+
+.sub a:link,.sub a:visited{ text-decoration: none;}
+
+hr{ border: 0; border-top: 1px solid gray; margin: 0; }
+
+ul { margin: 0; padding-left: 20px;
+list-style-type:none;
+}
+p { margin: 1px; }
+
+textarea
+{background-color: #0C0C0C;
+border: 1px solid #aabbaa;
+border-left: 2px #aabbaa solid;
+padding: 2px;
+margin: 2px 2px 2px 4px;
+color: #ffffff;
+}
+input,select{ background-color: #0C0C0C;
+border: 1px solid #aabbaa;
+border-left: 2px #aabbaa solid;
+padding: 2px;
+margin: 2px 2px 2px 4px;
+color: #ffffff;
+}
+
+
+.list1{
+color:#ffffff;
+	background-color: #0C0C0C;
+	border-top: 1px solid #7A7A7A;
+	margin: 0px;
+	padding: 2px;
+}
+
+.list2{
+color:#ffffff;
+	background-color: #0C0C0C;
+	border-top: 1px solid #7A7A7A;
+	margin: 0px;
+	padding: 2px;
+}
+.gmenu{
+	background-color: #0C0C0C;
+	
+	margin: 0px;
+	padding: 3px;
+}
+
+.rmenu{
+	
+	margin: 0px;
+	padding: 2px 0px 3px 4px;
+}
+.news{color: #ee0000;
+	background-color: #0C0C0C;
+	margin: 2px;
+	padding-left: 5px;
+	border-left: 3px solid #339999;
+	font-size: 11px;
+}
+.alarm{
+	border: 1px solid #dd0000;
+	color: #ffffff;
+	font-weight: bold;
+	padding: 3px 0px 3px 4px;
+}
+
+.tmn{
+	
+background-color: #0C0C0C;
+    text-align: left;
+    margin-top: 0px;
+    margin-bottom: 0px;
+     padding: 3px 0 0px 0px;
+    font-size: 14px;
+    font-family: tahoma, arial, verdana, sans-serif, Lucida Sans;
+    color: #7A7A7A;
+    text-shadow: 0 0 9px #206793;
+}
+
+.tmn a:hover{color: #115599;text-decoration: underline; }
+.tmn a:link,.tmn a:visited { color: #119999;  }
+
+
+
+
+
+.footer{ 
+  background: #616161; 
+    background: -moz-linear-gradient(top, #616161, #202020);
+    background: -webkit-gradient(linear, left top, left bottom, 
+                color-stop(0%,#616161), color-stop(100%,#202020));
+    background: -webkit-linear-gradient(top, #616161, #202020);
+    background: -o-linear-gradient(top, #616161, #202020); 
+    background: -ms-linear-gradient(top, #616161, #202020); 
+    background: linear-gradient(top, #616161, #202020);
+  border-bottom: 1px solid #383838;
+  color: #de1919;
+  margin: 0;
+  padding: 3px 0 4px 4px;
+}
+
+.footer a:link,.footer a:visited{ color: #dddddd; text-decoration: none; }
+
+.fmenu{
+background-color: #0C0C0C;
+    text-align: left;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    font-size: 14px;
+    font-family: Courier New;
+    color: #7A7A7A;
+    text-shadow: 0 0 9px #206793;
+	
+}
+.fmenu a { color: #119999;}
+.fmenu a:hover{color: red;text-decoration: underline; }
+
+   h3 { margin: 0; padding: 0px; }
+.text { background:  #0C0C0C repeat;font-size: 13px;padding: 2px;font-weight: 700;color: #ffffff;}
+
+.right {
+float:right;
+
+}
+
+.link{
+background-color: #0C0C0C;
+border-left: 3px solid #339999;
+	color: #757575;
+	font-size: small;
+	margin-top: 0px;
+	margin-left: 2px;
+	padding-left: 5px;
+}
+
+.mohdr{
+background-color: #0C0C0C;
+    text-align: left;
+    margin-top: 0px;
+    padding-left: 4px;
+    margin-bottom: 0px;
+    font-size: 14px;
+    font-family: Courier New;
+    color: #7A7A7A;
+    text-shadow: 0 0 9px #206793;
+}
+
+.mohdr a {
+background-color: #0C0C0C;
+    color: #616161;
+    transition: all 500ms;
+    -moz-transition: all 500ms; /* Firefox 4 */
+    -webkit-transition: all 500ms; /* Safari and Chrome */
+    -o-transition: all 500ms; /* Opera */}
+
+
+.headerko{
+background-color: #000000;
+}
+
+

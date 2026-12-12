@@ -1,0 +1,636 @@
+@charset "utf-8";
+
+
+
+
+
+/*
+
+
+***************************
+
+
+ Design by cuHyc
+
+
+ ICQ: 44-111-79-59
+
+
+ Портфоль: http://free-lance.ru
+
+
+***************************
+
+
+*/
+
+
+
+
+
+body {
+
+
+	background: #fff url(images/body.png) repeat-x bottom fixed;
+
+
+	color: #555;
+
+
+	font: 11px Verdana, Arial, Helvetica, sans-serif;
+
+
+	margin: auto;
+
+
+	max-width: 650px;
+
+
+}
+
+
+.logo {
+
+
+	background: #b6b7b8;
+
+
+	padding: 5px 0 2px 0;
+
+
+}
+
+
+.alarm {
+
+
+	background: #E61313;
+
+
+	margin: 0 0 2px 0;
+
+
+	color: #fff;
+
+
+	font-weight: bold;
+
+
+	padding: 3px 0px 3px 4px;
+
+
+}
+
+
+.end {
+
+
+	text-align: center;
+
+
+}
+
+
+.footer {
+
+
+	background: url(images/footer.png) repeat-x top #890000;
+
+
+	border-top: 1px solid #625757;
+
+
+	border-bottom: 1px solid #625757;
+
+
+	color: #fff;
+
+
+	margin: 1px 0;
+
+
+	padding: 5px 1px 5px 6px;
+
+
+}
+
+
+.copy {
+
+
+	border-top: 1px solid #c2c2c2;
+
+
+	text-align: center;
+
+
+	color: #3f5864;
+
+
+	padding: 3px 1px 1px 1px;
+
+
+	margin: 1px 0;
+
+
+}
+
+
+.copy a { color: #2688B3; }
+
+
+.func {
+
+
+	border-left: 4px solid #ff9232;
+
+
+	color: #927b66;
+
+
+	font-size: 10px;
+
+
+	padding: 0 0 0 4px;
+
+
+}
+
+
+.gray { color: #845c5c; }
+
+
+.green{ color: green; }
+
+
+.hdr {
+
+
+	background-color: #f1f1f1;
+
+
+	border-bottom: 1px solid #595959;
+
+
+	font-weight: bold;
+
+
+	padding-left: 2px;
+
+
+}
+
+
+.header {
+
+
+	background: #d32121 url(images/header.png) top repeat-x;
+
+
+	border-bottom: 1px solid #d34949;
+
+
+	border-top: 1px solid #d34949;
+
+
+	color: #fff;
+
+
+	margin: 1px 0;
+
+
+	padding: 4px 1px 4px 6px;
+
+
+}
+
+
+.footer a {
+
+
+   color: #fff;
+
+
+}
+
+
+.footer a:hover {
+
+
+   border-bottom: 1px dotted #fff;
+
+
+   color: #fff;
+
+
+}
+
+
+.left { float: left; }
+
+
+.list1 {
+
+
+	background: #f5e1e1;
+
+
+	margin: 1px 0;
+
+
+	padding: 4px;
+
+
+}
+
+
+.list2 {
+
+
+	background: #ffecec;
+
+
+	margin: 1px 0;
+
+
+	padding: 4px;
+
+
+}
+
+
+.b, .c {
+
+
+	margin: 0px;
+
+
+	padding: 2px;
+
+
+}
+
+
+.b { background: #ffe0e0; margin: 1px; color: #d44d4d; }
+
+
+.c { background: #fff; color: #ff9e2b; }
+
+
+
+
+
+.maintxt{
+
+
+}
+
+
+.tmn {
+
+
+	background: url(images/tmn.png) repeat-x bottom #f7d3d3;
+
+
+	border-top: 1px solid #c19191;
+
+
+	border-bottom: 1px solid #c19191;
+
+
+	color: #685656;
+
+
+	margin-bottom: 1px;
+
+
+	padding: 3px 0px 4px 6px;
+
+
+}
+
+
+.tmn a, .fmenu a { color: #be4949; }
+
+
+.tmn a:hover,.fmenu a:hover{
+
+
+	text-decoration: underline;
+
+
+}
+
+
+.bmenu, .phdr {
+
+
+	background: url(images/phdr.png) repeat-x bottom #ff4242;
+
+
+	color: #fff;
+
+
+	border-top: 1px solid #9b9b9b;
+
+
+	border-bottom: 1px solid #9b9b9b;
+
+
+	padding: 2px 4px;
+
+
+}
+
+
+.bmenu a, .phdr a { color: #fff; }
+
+
+.bmenu a:hover, .phdr a:hover { color: #ebebeb; border-bottom: 1px dotted #fff; }
+
+
+.phdr b { background: url(images/b_phdr.png) left no-repeat; padding-left: 24px; }
+
+
+.gmenu {
+
+
+	background: #ffc6b7;
+
+
+	margin: 1px;
+
+
+	color: #8e7a75;
+
+
+	border: 1px solid #e25a35;
+
+
+	padding: 3px 4px 3px 4px;
+
+
+}
+
+
+.gmenu a { color: #e25a35; }
+
+
+.fmenu {
+
+
+	color: #989898;
+
+
+    padding-left: 4px;
+
+
+    padding-bottom: 2px
+
+
+}
+
+
+.rmenu {
+
+
+	background: #F5E9EB;
+
+
+	border: 1px solid #E2C0C7;
+
+
+	margin: 1px 0;
+
+
+	padding: 4px;
+
+
+}
+
+
+.rmenu input, .rmenu textarea, .rmenu select { border: 1px solid #E2C0C7; }
+
+
+.rmenu input:focus, .rmenu textarea:focus { border: 1px solid #DBB0B9; background: #FDFBFB; }
+
+
+.phdr {
+
+
+	padding: 4px 4px 4px 2px;
+
+
+	margin: 1px 0;
+
+
+}
+
+
+.menu {
+
+
+	margin: 3px 0;
+
+
+	padding: 3px 4px 3px 4px;
+
+
+	border-bottom: 1px dotted #c2c2c2;
+
+
+}
+
+
+.news{
+
+
+	background: #ffe4e4 url(images/news.png) top right no-repeat;
+
+
+	font-size: x-small;
+
+
+	padding: 5px 4px;
+
+
+	margin: 1px 0;
+
+
+}
+
+
+.quote{
+
+
+	border-left: 4px solid #c3a6a6;
+
+
+	color: #c3a6a6;
+
+
+	font-size: x-small;
+
+
+	padding: 2px 0px 2px 4px;
+
+
+}
+
+
+.red, .red a {
+
+
+	color: #755151;
+
+
+}
+
+
+.reply {
+
+
+	border-left: 4px solid red;
+
+
+	color: #f00;
+
+
+	padding: 2px 0px 2px 4px;
+
+
+}
+
+
+.status{
+
+
+	color: #ff3f3f;
+
+
+	font-weight: bold;
+
+
+}
+
+
+.sub {
+
+
+	border-top: 1px dotted #7c0c0c;
+
+
+	font-size: x-small;
+
+
+	margin-top: 4px;
+
+
+}
+
+
+.clip {
+
+
+	color: #4a5663;
+
+
+	border: 1px solid white;
+
+
+	font-size: x-small;
+
+
+	background-color: #bfc6cf;
+
+
+	padding: 4px 4px 8px 4px;
+
+
+}
+
+
+.clip a { color: #424e59; }
+
+
+.phpcode {
+
+
+	background-color: #E0E6E9;
+
+
+	border: 1px dotted #9FAEBB;
+
+
+	margin-top: 4px;
+
+
+	padding: 0px 2px 0px 2px;
+
+
+}
+
+
+td a {
+
+
+   color: #fff;
+
+
+   background-color: #ff3b3b;
+
+
+}
+
+
+td a:hover {
+
+
+   color: #ff3b3b;
+
+
+   background-color: #fff;
+
+
+}
+
+
+a { color: #888; text-decoration: none; }
+
+
+a:hover { color: #595959; }
+
+
+p { margin: 1px; }
+
+
+form, input, textarea, select { font: 13px Trebuchet MS, Tahoma; margin: 0; }
+
+
+form {  }
+
+
+input, textarea, select { background: #F4F4F4; border: 1px solid #ec7272; color: #ab6969; padding: 3px; margin: 2px; }
+
+
+input:focus, textarea:focus, select:focus { background: #fff; border: 1px solid #d63737; color: #753535; }
+
+
+input[type="submit"] { background: url(images/footer.png) repeat-x bottom #cd0000; padding: 3px 5px; color: #fff; border: 1px solid #625757; }
+
+
+input[type="submit"]:hover, input[type="submit"]:focus { border: 1px solid #999; }
+
+
+input[type="file"] { margin: 2px 0; }
+
+
+hr { border: 0; border-top: 1px dotted #960000; margin: 5px 0; }
+
+
+h3 { margin: 0; padding: 0 0 2px 0; }
+
+
+ul { margin: 0; padding-left: 20px; }
+
+

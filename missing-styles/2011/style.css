@@ -1,0 +1,410 @@
+body { 
+
+color : #7b7b7b; 
+
+margin : 0; 
+
+font : 12px Arial, Helvetica, Geneva, Swiss, SunSans-Regular; max-width: 650px; margin: 1px auto;
+	padding: 1px 1px 0px 1px;
+
+} 
+
+a:link, a:active, a:visited { 
+
+color : #0c9dd1; 
+
+text-decoration : none; 
+
+} 
+
+a:hover, a:focus { 
+
+color : #ff1919; 
+
+text-decoration : underline; 
+
+} 
+
+img { 
+
+vertical-align : middle; 
+
+border-style : none; 
+
+} 
+
+hr { 
+
+margin-top : 2px; 
+
+margin-bottom : 2px; 
+
+border-bottom : 1px solid #dfdfdf; 
+
+border-top-style : none; 
+
+border-top-width : 0; 
+
+border-right-style : none; 
+
+border-right-width : 0; 
+
+border-left-style : none; 
+
+border-left-width : 0; 
+
+} 
+
+form { 
+
+font-size : small; 
+
+margin : 0; 
+
+padding : 0; 
+
+} 
+
+h3 { 
+
+margin : 0; 
+
+padding : 0; 
+
+padding-bottom : 2px; 
+
+} 
+
+p { 
+
+margin-top : 6px; 
+
+margin-bottom : 6px; 
+
+} 
+
+ul { 
+
+margin : 0; 
+
+padding-left : 20px; 
+
+} 
+
+body div { 
+
+border-bottom : 1px solid #8fdef3; 
+
+background : #b4e8f6 url(images/head.png) repeat-x 0% top; 
+
+} 
+
+div + div, div div { 
+
+background-color : transparent; 
+
+background-image : none; 
+
+border-bottom-style : none; 
+
+} 
+
+.alarm { 
+
+background-color : #ffe3e3; 
+
+color : #df0000; 
+
+font-weight : bold; 
+
+margin : 1px; 
+
+padding : 4px; 
+
+} 
+
+.alarm a:link, .alarm a:visited { 
+
+color : #df0000; 
+
+font-size : x-small; 
+
+text-decoration : underline; 
+
+} 
+
+.header { 
+
+color : #0c9dd1; 
+
+font-size : 11px; 
+
+background-color : transparent; 
+
+margin-top : -15px; 
+
+margin-bottom : 1px; 
+
+padding-left : 4px; 
+
+} 
+
+.bmenu, .phdr, .fmenu { 
+
+margin-top : 1px; 
+
+margin-bottom : 1px; 
+
+padding : 4px; 
+
+border-bottom : 1px solid #d9d9d9; 
+
+background : #ededed url(images/title.gif) repeat-x 50% top; 
+
+} 
+
+.clip { 
+
+color : #4a5663; 
+
+border : 1px solid white; 
+
+font-size : x-small; 
+
+background-color : #e5ebf4; 
+
+padding : 4px 4px 8px; 
+
+} 
+
+.clip a:link, .clip a:visited { 
+
+color : #424e59; 
+
+} 
+
+.end { 
+
+text-align : center; 
+
+} 
+
+.footer { 
+
+color : #fff; 
+
+text-align : center; 
+
+padding : 4px; 
+
+background : #5088b0 url(images/copy.gif) repeat-x 50% top; 
+
+} 
+
+.footer a { 
+
+color : #fff; 
+
+border-bottom : 1px dotted #7ad4f0; 
+
+} 
+
+.func { 
+
+border-left : 3px solid #25c6ff; 
+
+color : #757575; 
+
+font-size : x-small; 
+
+margin-top : 4px; 
+
+margin-left : 2px; 
+
+padding-left : 4px; 
+
+} 
+
+.gmenu { 
+
+margin-top : 1px; 
+
+margin-bottom : 1px; 
+
+padding : 4px; 
+
+border-bottom : 1px solid #b3e5f3; 
+
+background : #f0fcff; 
+
+} 
+
+.gray { 
+
+color : #586776; 
+
+} 
+
+.green { 
+
+color : green; 
+
+} 
+
+.hdr { 
+
+background-color : #f1f1f1; 
+
+border-bottom : 1px solid #595959; 
+
+font-weight : bold; 
+
+padding-left : 2px; 
+
+} 
+
+.left { 
+
+float : left; 
+
+} 
+
+.list1, .b { 
+
+background-color : #fff; 
+
+padding : 4px; 
+
+border-bottom : 1px solid #e7e7e7; 
+
+} 
+
+.list2, .c { 
+
+background-color : #f8f8f8; 
+
+margin-bottom : 1px; 
+
+padding : 4px; 
+
+border-color : white white #ececec; 
+
+border-style : solid; 
+
+border-width : 1px; 
+
+} 
+
+.menu, .news { 
+
+margin-top : 1px; 
+
+margin-bottom : 1px; 
+
+padding : 4px; 
+
+border-bottom : 1px solid #d9d9d9; 
+
+background : url(images/main.gif) repeat-x 50% top; 
+
+} 
+
+.phpcode { 
+
+background-color : #f1f9fd; 
+
+border : 1px dotted #b7cadb; 
+
+margin-top : 4px; 
+
+padding : 0 2px; 
+
+} 
+
+.quote { 
+
+border-left : 3px solid #c0c0c0; 
+
+color : #878787; 
+
+font-size : x-small; 
+
+padding : 2px 0 2px 4px; 
+
+margin-left : 2px; 
+
+} 
+
+.red, .red a:link, .red a:visited { 
+
+color : #ff0000; 
+
+} 
+
+.reply { 
+
+border-left : 3px solid red; 
+
+color : #ff0000; 
+
+padding : 2px 0 2px 4px; 
+
+} 
+
+.rmenu { 
+
+color : #ff3a3a; 
+
+background-color : #fff4f4; 
+
+border : 1px solid white; 
+
+margin : 1px; 
+
+padding : 4px; 
+
+} 
+
+.status { 
+
+color : #cd853f; 
+
+font-weight : bold; 
+
+font-size : x-small; 
+
+padding-left : 0; 
+
+} 
+
+.sub { 
+
+border-top : 1px dotted #cecece; 
+
+font-size : x-small; 
+
+margin-top : 4px; 
+
+} 
+
+.sub a:link, .sub a:visited { 
+
+text-decoration : none; 
+
+} 
+
+.tmn { 
+
+padding : 4px; 
+
+border-top : 1px solid #d5f6ff; 
+
+border-bottom : 1px solid #baebf8; 
+
+background : #e5f9fe url(images/auth.gif) repeat-x 50% top; 
+
+} 
+
+/*Style by Mad
+
+http://wapdiz.ru*/

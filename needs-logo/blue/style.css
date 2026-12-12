@@ -1,0 +1,87 @@
+/*????*/
+body{color : #515151; font-size: 12px; font-family: Tahoma; background-color: #fff; margin: 0; padding: 0; max-width: 650px; margin: 1px auto;
+	padding: 1px 1px 0px 1px;}
+a:link, a:visited{color: #007dff; text-decoration: none;}
+a:hover{color: #1049a5; text-decoration: none;}
+/*???? ????? ? ??????*/
+input, textarea, select{color: #515151; background-color: #fff; background-image: url(images/input.gif); background-repeat: repeat-x; background-position: 50% top; margin-right: 1px; margin-bottom: 1px; padding: 1px 4px; border: 1px solid #b5b5b5;}
+input:hover, textarea:hover, select:hover{color: #515151; background-color: #fff; background-image: url(images/menu.gif); background-repeat: repeat-x; background-position: 50% top; margin-right: 1px; padding: 1px 4px; border: 1px solid #b5b5b5;}
+input:focus, textarea:focus, select:focus{color: #007dff; background-color: #fff; background-image: url(images/menu.gif); background-repeat: repeat-x; background-position: 50% top; margin-right: 1px;
+padding: 1px 4px; border: 1px solid #b5b5b5;}
+
+form{margin: 0; padding: 0;}
+h3{margin: 0; padding: 0; padding-bottom: 2px;}
+hr{margin-top: 2px; margin-bottom: 2px; border-top: 1px solid #e3e3e3; border-right-style: none; border-right-width: 0; border-bottom-style: none; border-bottom-width: 0; border-left-style: none; border-left-width: 0;}
+p{margin-top: 6px; margin-bottom: 6px;}
+ul{margin: 0; padding-left: 20px;}
+
+.header, .footer{background-image: url(images/header.gif); color: #fff; background-color: #003894; background-repeat: repeat-x; background-position: 50% top; margin-bottom: 1px; padding: 3px; border-top: 1px solid #000063; border-bottom: 1px solid #000063;}
+.footer a{color: #fff; text-decoration: none; border-bottom: 1px dotted #fff;}
+.footer a:hover{text-decoration: none; color: #fffaee; border-bottom: 1px dotted #fffaee;}
+.tmn, .fmenu{color: #fff; background-color: #5a595a; background-image: url(images/tmn.gif); background-repeat: repeat-x; background-position: 50% top; margin-top: 1px; margin-bottom: 1px; padding: 3px; border-top: 1px solid #080808; border-bottom: 1px solid #080808;}
+.tmn a:link, .tmn a:visited, .fmenu a:link, .fmenu a:visited{color: #cecece; text-decoration: none; border-bottom: 1px dotted #cecece;}
+.tmn a:hover, .fmenu a:hover{color: #fff; border-bottom: 1px dotted #fff;}
+.bmenu, .phdr, .hdr{color: #fffaee;
+background-color: #319aff; background-image: url(images/bmenu.gif); background-repeat: repeat-x; background-position: 50% top; margin-top: 1px; margin-bottom: 1px; padding: 2px; border: 1px solid #007dff;}
+.bmenu a, .phdr a, .hdr a{color: #fffaee; border-bottom: 1px dotted #b1a485;}
+.bmenu a:hover, .phdr a:hover, .hdr a:hover{color: #fffaee; border-bottom: 1px dotted #1049a5;}
+.gmenu{color: #007dff; background-color: #d6d3d6; background-image: url(images/gmenu.gif); background-repeat: repeat-x; background-position: 50% top; margin-top: 1px; margin-bottom: 1px; padding: 2px; border: 1px solid #b5b5b5;}
+.gmenu a{color: #848484; text-decoration: none; border-bottom: 1px dotted #fff;}
+
+.gmenu a:hover{color: #fff; border-bottom: 1px dotted #1049a5; text-decoration: none;}
+.maintxt{background-color: #fff; margin: 1px; padding-right: 1px; padding-left: 1px; border: 1px solid #cecece;}
+.menu, .news{background-color: #fff;
+background-image: url(images/menu.gif); background-repeat: repeat-x; background-position: 50% top; margin-top: 1px; margin-bottom: 1px; padding: 2px; border: 1px solid #cecece;}
+.rmenu, .alarm{color: #ff6163; background-color: #ffe3e7; margin-top: 1px; margin-bottom: 1px; padding: 2px; border: 1px solid #f7b6bd;}
+.end{text-align: center;}
+.list1, .b{background-color: #deefff;
+margin-top: 1px; margin-bottom: 1px; padding: 2px; border: 1px solid #cecece;}
+.list2, .c{background-color: #cee7ff; margin-top: 1px; margin-bottom: 1px; padding: 2px; border: 1px solid #cecece;}
+/*?????? ????????? ??????*/
+.clip{color: #515151; border: 1px solid #cecece; font-size: x-small; background-color: #fff; padding: 4px 4px 8px;}
+
+/*??????*/
+.quote{border-left: 4px solid #c1c1c1;
+color: #878787; font-size: x-small;
+padding: 2px 0 2px 4px; margin-left: 2px;}
+/*????? ??????*/
+.reply {border-left: 4px solid #ff9631; color: #007dff; padding: 2px 0 2px 4px;}
+/*???????? ???? ?????????*/
+.sub{border-top: 1px dotted #007dff; font-size: x-small; margin-top: 4px;}
+.sub a:link, .sub a:visited{text-decoration: none;}
+.status{color: #ff9631; font-weight: bold; font-size: x-small; padding-left: 0;}
+.func{border-left: 4px solid #ff9631;
+color: #757575; font-size: x-small;
+margin-top: 4px; margin-left: 2px;
+padding-left: 4px;}
+
+.gray{color: #848484;}
+.green{color: #66bd00;}
+.red, .red a:link, .red a:visited{color: #ff3031;}
+
+.phpcode{color: #848484; background-color: #fff; border: 1px dotted #298a29; margin-top: 4px;
+padding: 0 2px;}
+.left{float: left;}
+
+.forum #menu, .forum #search .text  {border-color:#32CD32;}
+.forum #header {height:37px;background:url(http://msinhvien.com/style/header_bg_forum.gif) repeat-x;padding:3px 0 0 10px}
+.forum #menu .active, .forum #search .button, .forum h1.title {background:#32CD32;}
+.forum #footer {text-align:center;padding:5px 0;background:#32CD32;color:#fff}
+.forum .list li {list-style:square;margin:3px 0 3px 13px;color:#32CD32}
+.forum .tab .active {color:#32CD32}
+.forum {background:red}
+.forum .guide li {color:#000}
+.forum .msg {border-bottom: 1px solid #32CD32; padding: 5px;background:#32CD32}
+.forum .error {color:#32CD32}
+.forum .info {color:#32CD32}
+.forum p,td {line-height:15px}
+#menu {padding-left:5px;border-bottom:5px solid #FF0000;font-size:12px}
+#menu a {color:#1E90FF;font-weight:bold}
+#menu tr, #menu td{height:25px;padding-top:4px}
+#menu td {padding-left:5px;padding-right:5px;text-align:center}
+#menu .active {background:#1E90FF;}
+#menu .active a {color:#1E90FF}
+
+/*Design by Savab
+http://savab.org.ru
+Icq: 206-13-15*/
