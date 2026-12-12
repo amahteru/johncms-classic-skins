@@ -10,10 +10,10 @@
 
 | 目录 | 含义 | 数量 |
 |---|---|---|
-| [`usable/original/`](usable/original/) | 原版直接可用 | 8 |
-| [`usable/patched/`](usable/patched/) | 补全样式后可用 | 8 |
-| [`needs-logo/`](needs-logo/) | 缺原版 logo | 11 |
-| [`minor-issues/`](minor-issues/) | 有小问题 | 5 |
+| [`usable/original/`](usable/original/) | 原版直接可用 | 7 |
+| [`usable/patched/`](usable/patched/) | 补全样式后可用 | 7 |
+| [`needs-logo/`](needs-logo/) | 缺原版 logo | 16 |
+| [`minor-issues/`](minor-issues/) | 有小问题 | 2 |
 | [`missing-styles/`](missing-styles/) | 缺样式 | 30 |
 | [`not-recommended/`](not-recommended/) | 不建议 | 14 |
 | [`duplicates/`](duplicates/) | 重复 | 5 |
@@ -31,7 +31,6 @@
 | [Vangel](usable/original/Vangel/) | Vangel (youfeat.ru) | — |
 | [default_mod_kip](usable/original/default_mod_kip/) | kip | — |
 | [prostreet_mod_kip](usable/original/prostreet_mod_kip/) | kip | — |
-| [catroxs-wap](usable/original/catroxs-wap/) | catroxs.org | 图片沿用 blackwap；logo 是作者站点 catroxs.org 的标志 |
 
 ### 补全样式后可用
 
@@ -44,7 +43,6 @@
 | [GanzhaStyle_by_XaOS](usable/patched/GanzhaStyle_by_XaOS/) | XaOS | 补了 .b .c |
 | [lite-green](usable/patched/lite-green/) | — | 补了 .b .c |
 | [blek](usable/patched/blek/) | — | 补了 .red .green .b .c |
-| [blue_panel](usable/patched/blue_panel/) | — | rmenu.gif、op.gif、tz.gif 去掉了损坏的多余帧，只保留第一帧；logo 是作者留的 TEST.RU 占位图 |
 
 ### 缺原版 logo
 
@@ -61,16 +59,18 @@
 | [blue](needs-logo/blue/) | Savab (savab.org.ru) | 没有 logo，引用外站图片 |
 | [facebook](needs-logo/facebook/) | Mackie | logo 是越南网站 WapNhanh 的标志，署名被改过 |
 | [sang](needs-logo/sang/) | Mad (wapdiz.ru) | blurange 的越南扩展版，logo 被替换 |
+| [catroxs-wap](needs-logo/catroxs-wap/) | catroxs.org | logo 是 catroxs.org 站点的站标；图片沿用 blackwap |
+| [blue_panel](needs-logo/blue_panel/) | — | logo 是作者留的 TEST.RU 占位图；rmenu.gif、op.gif、tz.gif 去掉了损坏的多余帧，只保留第一帧 |
+| [catroxs-web](needs-logo/catroxs-web/) | catroxs.org | catroxs-wap 的电脑版，logo 是 catroxs.org 站点的站标，缺 down.png |
+| [wblue](needs-logo/wblue/) | — | logo 是 WMAB.Ru 站点的站标；6.x 皮肤，没带图标 |
+| [wgreen](needs-logo/wgreen/) | — | logo 是 WMAB.Ru 站点的站标；6.x 皮肤，没带图标 |
 
 ### 有小问题
 
 | 皮肤 | 作者 | 说明 |
 |---|---|---|
 | [Chocolate](minor-issues/Chocolate/) | Z3RO (shapy.us) | 只有 logo.png，没有 logo.gif |
-| [blue_panel](minor-issues/blue_panel/) | — | rmenu.gif 等 3 张 GIF 带损坏的多余帧，出错框、提醒框和话题图标会闪黑（修好的在 usable/patched/）；logo 是 TEST.RU 占位图 |
-| [catroxs-web](minor-issues/catroxs-web/) | catroxs.org | catroxs-wap 的电脑版，缺 down.png；logo 是作者站点 catroxs.org 的标志 |
-| [wblue](minor-issues/wblue/) | — | 6.x 皮肤，没带图标；logo 是 WMAB.Ru 站点的标志 |
-| [wgreen](minor-issues/wgreen/) | — | 6.x 皮肤，没带图标；logo 是 WMAB.Ru 站点的标志 |
+| [blue_panel](minor-issues/blue_panel/) | — | rmenu.gif 等 3 张 GIF 带损坏的多余帧，出错框、提醒框和话题图标会闪黑（修好的在 needs-logo/）；logo 是 TEST.RU 占位图 |
 
 ### 缺样式
 
