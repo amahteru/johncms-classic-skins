@@ -10,10 +10,10 @@
 
 | 目录 | 含义 | 数量 |
 |---|---|---|
-| [`usable/original/`](usable/original/) | 原版直接可用 | 10 |
-| [`usable/patched/`](usable/patched/) | 补全样式后可用 | 7 |
+| [`usable/original/`](usable/original/) | 原版直接可用 | 9 |
+| [`usable/patched/`](usable/patched/) | 补全样式后可用 | 8 |
 | [`needs-logo/`](needs-logo/) | 缺原版 logo | 10 |
-| [`minor-issues/`](minor-issues/) | 有小问题 | 4 |
+| [`minor-issues/`](minor-issues/) | 有小问题 | 5 |
 | [`missing-styles/`](missing-styles/) | 缺样式 | 30 |
 | [`not-recommended/`](not-recommended/) | 不建议 | 14 |
 | [`duplicates/`](duplicates/) | 重复 | 5 |
@@ -33,7 +33,6 @@
 | [default_mod_kip](usable/original/default_mod_kip/) | kip | — |
 | [prostreet_mod_kip](usable/original/prostreet_mod_kip/) | kip | — |
 | [catroxs-wap](usable/original/catroxs-wap/) | catroxs.org | 图片沿用 blackwap |
-| [blue_panel](usable/original/blue_panel/) | — | — |
 
 ### 补全样式后可用
 
@@ -46,6 +45,7 @@
 | [GanzhaStyle_by_XaOS](usable/patched/GanzhaStyle_by_XaOS/) | XaOS | 补了 .b .c |
 | [lite-green](usable/patched/lite-green/) | — | 补了 .b .c |
 | [blek](usable/patched/blek/) | — | 补了 .red .green .b .c |
+| [blue_panel](usable/patched/blue_panel/) | — | 去掉了 rmenu.gif、op.gif、tz.gif 末尾多余的一帧 |
 
 ### 缺原版 logo
 
@@ -67,6 +67,7 @@
 | 皮肤 | 作者 | 说明 |
 |---|---|---|
 | [Chocolate](minor-issues/Chocolate/) | Z3RO (shapy.us) | 只有 logo.png，没有 logo.gif |
+| [blue_panel](minor-issues/blue_panel/) | — | rmenu.gif 等 3 张 GIF 末尾多一帧，出错和提醒框会闪黑条（修好的在 usable/patched/） |
 | [catroxs-web](minor-issues/catroxs-web/) | catroxs.org | catroxs-wap 的电脑版，缺 down.png |
 | [wblue](minor-issues/wblue/) | — | 6.x 皮肤，没带图标 |
 | [wgreen](minor-issues/wgreen/) | — | 6.x 皮肤，没带图标 |
